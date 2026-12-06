@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-07",
+  "entries": [
+    {
+      "time": "16:37:48",
+      "warehouse_id": 8,
+      "warehouse": "Склад Арго",
+      "platform": "OZON",
+      "invoice": "[Ozon_2026-11-07] Списание FBS Озон Арго 1",
+      "wb_file": "manual",
+      "num": "[Ozon_2026-11-07] Списание FBS Озон Арго 1",
+      "items": [
+        {
+          "id": 458,
+          "name": "Биотин Pro+",
+          "amount": -1
+        },
+        {
+          "id": 181,
+          "name": "Коллаген (Коллаген) новый",
+          "amount": -1
+        },
+        {
+          "id": 186,
+          "name": "Витамины для женщин (for women)",
+          "amount": -1
+        }
+      ],
+      "total_items": 3,
+      "total_units": 3
+    },
+    {
+      "time": "16:38:45",
+      "warehouse_id": 7,
+      "warehouse": "Краер",
+      "platform": "OZON",
+      "invoice": "[Ozon_2026-11-07] Списание FBS Озон Краер 9",
+      "wb_file": "manual",
+      "num": "[Ozon_2026-11-07] Списание FBS Озон Краер 9",
+      "items": [
+        {
+          "id": 500,
+          "name": "Дренаж лесные Ягоды",
+          "amount": -4
+        },
+        {
+          "id": 464,
+          "name": "Коллаген Манго",
+          "amount": -4
+        },
+        {
+          "id": 463,
+          "name": "Коллаген Малина",
+          "amount": -4
+        },
+        {
+          "id": 504,
+          "name": "Дренаж Апельсин",
+          "amount": -2
+        },
+        {
+          "id": 78,
+          "name": "Дренаж Груша",
+          "amount": -4
+        }
+      ],
+      "total_items": 5,
+      "total_units": 18
+    },
+    {
+      "time": "16:39:46",
+      "warehouse_id": 9,
+      "warehouse": "Склад Атлантик",
+      "platform": "OZON",
+      "invoice": "[Ozon_2026-11-07] Списание FBS Озон Атлантик 10",
+      "wb_file": "manual",
+      "num": "[Ozon_2026-11-07] Списание FBS Озон Атлантик 10",
+      "items": [
+        {
+          "id": 499,
+          "name": "Дренаж Грейпфрут",
+          "amount": -4
+        },
+        {
+          "id": 523,
+          "name": "Дренаж Груша",
+          "amount": -4
+        },
+        {
+          "id": 206,
+          "name": "Сыворотка для лица Glatte - Анти Акне",
+          "amount": -1
+        },
+        {
+          "id": 496,
+          "name": "Дренаж дой-пак грейпфрут",
+          "amount": -5
+        },
+        {
+          "id": 50,
+          "name": "Сыворотка Ботокс Ночной",
+          "amount": -1
+        }
+      ],
+      "total_items": 5,
+      "total_units": 15
+    }
+  ]
+}

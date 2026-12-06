@@ -1,0 +1,53 @@
+{
+  "kind": "revision",
+  "wid": 9,
+  "warehouse_folder": "атлантик",
+  "invoice": "Выравнивание ревизии 09/10/2026 Атлантик",
+  "src_file": "revision_Атлантик_2026-10-09_1450.xlsx",
+  "created_at": "2026-10-09 14:51:46",
+  "write_off": [
+    {
+      "id": 173,
+      "amount": -15,
+      "name": "ЖК капсулы (ночь)"
+    },
+    {
+      "id": 477,
+      "amount": -2,
+      "name": "ЖК БАД дойпак дренаж клубника-киви"
+    },
+    {
+      "id": 495,
+      "amount": -19,
+      "name": "ЖК БАД дойпак дренаж груша"
+    },
+    {
+      "id": 499,
+      "amount": -1,
+      "name": "ЖК БАД дренаж грейпфрут"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 171,
+      "amount": 1,
+      "name": "ЖК шоты (цитрус-имбирь)"
+    },
+    {
+      "id": 505,
+      "amount": 1,
+      "name": "ЖК БАД дренаж дыня"
+    },
+    {
+      "id": 523,
+      "amount": 16,
+      "name": "ЖК БАД дренаж груша"
+    }
+  ],
+  "total_write_off_items": 4,
+  "total_write_off_units": 37,
+  "total_receipt_items": 3,
+  "total_receipt_units": 18,
+  "response_write_off": {},
+  "response_receipt": {}
+}

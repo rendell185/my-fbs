@@ -1,0 +1,18 @@
+{
+  "kind": "receipt",
+  "wid": 8,
+  "warehouse_folder": "арго",
+  "invoice": "Поставка Питер 02/12/2026 №1697",
+  "src_file": "Накладная № НФ-1012 от 01.12.2026.pdf",
+  "created_at": "2026-12-02 14:20:40",
+  "contents": [
+    {
+      "id": 186,
+      "amount": 120,
+      "name": "БАД ZT. Для женщин, 60 капс. (банка 200 мл), 0426"
+    }
+  ],
+  "total_items": 1,
+  "total_units": 120,
+  "response": {}
+}

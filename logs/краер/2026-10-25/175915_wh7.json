@@ -1,0 +1,41 @@
+{
+  "invoice": "[299001338_2026-10-25] Списание FBS Краер 7",
+  "warehouse": "Краер",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 74,
+        "amount": -2
+      },
+      {
+        "id": 450,
+        "amount": -1
+      },
+      {
+        "id": 524,
+        "amount": -1
+      },
+      {
+        "id": 502,
+        "amount": -2
+      },
+      {
+        "id": 475,
+        "amount": -1
+      },
+      {
+        "id": 476,
+        "amount": -1
+      },
+      {
+        "id": 486,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "[299001338_2026-10-25] Списание FBS Краер 7",
+    "type": 3
+  },
+  "total_items": 7,
+  "total_units": 9
+}

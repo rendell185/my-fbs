@@ -1,0 +1,65 @@
+{
+  "wb_file": "fbs_supply_WB-GI-288858492_2026-10-06.xlsx",
+  "warehouse_id": 8,
+  "warehouse": "Склад Арго",
+  "platform": "WB",
+  "invoice": "288858492_2026-10-06[25]",
+  "payload": {
+    "mission_id": 8,
+    "contents": [
+      {
+        "id": 458,
+        "amount": -5
+      },
+      {
+        "id": 211,
+        "amount": -3
+      },
+      {
+        "id": 181,
+        "amount": -4
+      },
+      {
+        "id": 295,
+        "amount": -4
+      },
+      {
+        "id": 209,
+        "amount": -4
+      },
+      {
+        "id": 379,
+        "amount": -5
+      },
+      {
+        "id": 190,
+        "amount": -1
+      },
+      {
+        "id": 191,
+        "amount": -3
+      },
+      {
+        "id": 182,
+        "amount": -5
+      },
+      {
+        "id": 270,
+        "amount": -1
+      },
+      {
+        "id": 369,
+        "amount": -1
+      },
+      {
+        "id": 186,
+        "amount": -4
+      }
+    ],
+    "invoice_number": "288858492_2026-10-06[25]",
+    "type": 3
+  },
+  "total_items": 12,
+  "total_units": 40,
+  "batch": true
+}

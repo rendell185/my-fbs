@@ -1,0 +1,883 @@
+{
+  "baseline_time": "2026-10-27 08:11:32",
+  "baseline_stock": {
+    "9": {
+      "176": {
+        "name": "ЖК капсулы (день)",
+        "amount": 933
+      },
+      "83": {
+        "name": "Guarchibao Fat Burner БАД капсулы ДЕНЬ (Рубин)",
+        "amount": 0
+      },
+      "298": {
+        "name": "ЖК дренаж (груша)",
+        "amount": 154
+      },
+      "477": {
+        "name": "ЖК БАД дойпак дренаж клубника-киви",
+        "amount": 1365
+      },
+      "308": {
+        "name": "Glatte крем для рук",
+        "amount": 14
+      },
+      "475": {
+        "name": "Guarchibao БАД дойпак дренаж клубника-киви",
+        "amount": 0
+      },
+      "349": {
+        "name": "X-CAPS гель-смазка 200мл",
+        "amount": 0
+      },
+      "29": {
+        "name": "Guarchibao дренаж (манго)",
+        "amount": 0
+      },
+      "19": {
+        "name": "Fat Burner БАД капсулы НОЧЬ (Рубин)",
+        "amount": 0
+      },
+      "177": {
+        "name": "ЖК чай (мате)",
+        "amount": 758
+      },
+      "374": {
+        "name": "Glatte Крем для тела",
+        "amount": 0
+      },
+      "198": {
+        "name": "Лубрикант X-caps",
+        "amount": 0
+      },
+      "398": {
+        "name": "ЖК Чай Мате НОВЫЙ",
+        "amount": 0
+      },
+      "498": {
+        "name": "ЖК БАД дренаж (клубника-киви)",
+        "amount": 1743
+      },
+      "16": {
+        "name": "Guarchibao чай (имбирь-лимон)",
+        "amount": -5
+      },
+      "8": {
+        "name": "Guarchibao саше Малина",
+        "amount": 0
+      },
+      "373": {
+        "name": "Guarchibao Beauty Масло от растяжек",
+        "amount": 0
+      },
+      "455": {
+        "name": "ЖК матча",
+        "amount": 0
+      },
+      "448": {
+        "name": "ЖК жидкий дренаж пина-колада",
+        "amount": 0
+      },
+      "195": {
+        "name": "Guarchibao дренаж (дыня-арбуз)",
+        "amount": 0
+      },
+      "342": {
+        "name": "Guarchibao Шейкер Розовый Новый",
+        "amount": 0
+      },
+      "44": {
+        "name": "Glatte крем",
+        "amount": 0
+      },
+      "297": {
+        "name": "ЖК дренаж (лесные ягоды)",
+        "amount": 0
+      },
+      "390": {
+        "name": "Glatte Соль НОВАЯ",
+        "amount": 0
+      },
+      "296": {
+        "name": "ЖК дренаж (манго)",
+        "amount": 0
+      },
+      "495": {
+        "name": "ЖК БАД дойпак дренаж груша",
+        "amount": 361
+      },
+      "28": {
+        "name": "Guarchibao дренаж (клубника-киви)",
+        "amount": 0
+      },
+      "494": {
+        "name": "ЖК БАД дойпак дренаж дыня",
+        "amount": 745
+      },
+      "384": {
+        "name": "ЖК Чай \"Амазонский чай с жасмином",
+        "amount": 802
+      },
+      "85": {
+        "name": "БАД Guarchibao Иммунити Форте",
+        "amount": 0
+      },
+      "10": {
+        "name": "Guarchibao саше Шоколад",
+        "amount": 0
+      },
+      "447": {
+        "name": "ЖК жидкий дренаж вишня-амаретто",
+        "amount": 0
+      },
+      "25": {
+        "name": "Guarchibao Корректор аппетита",
+        "amount": 0
+      },
+      "169": {
+        "name": "X-caps (15 капсул)",
+        "amount": 0
+      },
+      "269": {
+        "name": "ЖК дренаж (грейпфрут)",
+        "amount": 0
+      },
+      "285": {
+        "name": "набор \"Glatte\" ботокс  День +Ночь",
+        "amount": 0
+      },
+      "352": {
+        "name": "Fat Burner БАД капсулы НОЧЬ 60 шт   NEW",
+        "amount": 0
+      },
+      "7": {
+        "name": "Guarchibao саше Ваниль",
+        "amount": 0
+      },
+      "371": {
+        "name": "Guarchibao Beauty Холодное обертывание",
+        "amount": 0
+      },
+      "496": {
+        "name": "ЖК БАД дойпак дренаж грейпфрут",
+        "amount": 480
+      },
+      "523": {
+        "name": "ЖК БАД дренаж груша",
+        "amount": 1072
+      },
+      "43": {
+        "name": "Glatte саше",
+        "amount": 0
+      },
+      "351": {
+        "name": "Guarchibao Fat Burner БАД капсулы ДЕНЬ 60шт NEW",
+        "amount": 0
+      },
+      "45": {
+        "name": "Glatte крем пенка 5%",
+        "amount": 0
+      },
+      "206": {
+        "name": "Glatte - сыворотка Анти акне",
+        "amount": 523
+      },
+      "505": {
+        "name": "ЖК БАД дренаж дыня",
+        "amount": 1145
+      },
+      "49": {
+        "name": "Glatte BOTOX День",
+        "amount": 0
+      },
+      "309": {
+        "name": "Glatte крем для век",
+        "amount": 48
+      },
+      "518": {
+        "name": "ЖК дренаж дойпак грейпфрут двушка",
+        "amount": 0
+      },
+      "54": {
+        "name": "Молот Тора капсулы (7 капсул)",
+        "amount": 0
+      },
+      "372": {
+        "name": "Guarchibao Beauty Крем антицеллюлитный",
+        "amount": 0
+      },
+      "375": {
+        "name": "Glatte Крем для лица с ретинолом",
+        "amount": 42
+      },
+      "56": {
+        "name": "Молот Тора (капли)",
+        "amount": 0
+      },
+      "173": {
+        "name": "ЖК капсулы (ночь)",
+        "amount": 1048
+      },
+      "152": {
+        "name": "Guarchibao Коллаген (малина) стики",
+        "amount": 0
+      },
+      "9": {
+        "name": "Guarchibao саше Ананас",
+        "amount": 0
+      },
+      "497": {
+        "name": "ЖК БАД дренаж (лесные ягоды)",
+        "amount": 1722
+      },
+      "268": {
+        "name": "ЖК дренаж (клубника-киви)",
+        "amount": 0
+      },
+      "376": {
+        "name": "Glatte Крем для лица барьерный",
+        "amount": 21
+      },
+      "339": {
+        "name": "Guarchibao Шейкер Черный Новый",
+        "amount": 0
+      },
+      "347": {
+        "name": "ЖК дренаж (дыня Алтай)",
+        "amount": 0
+      },
+      "197": {
+        "name": "Лубрикант Молот тора",
+        "amount": 5
+      },
+      "78": {
+        "name": "БАД Guarchibao дренаж (груша)",
+        "amount": 0
+      },
+      "30": {
+        "name": "Guarchibao дренаж (груша)",
+        "amount": 0
+      },
+      "449": {
+        "name": "ЖК жидкий дренаж гранат-гренадин",
+        "amount": 0
+      },
+      "77": {
+        "name": "Аликапс №12",
+        "amount": 0
+      },
+      "348": {
+        "name": "Молот тора гель-смазка 200мл",
+        "amount": 0
+      },
+      "47": {
+        "name": "Glatte крем пенка 15%",
+        "amount": 725
+      },
+      "171": {
+        "name": "ЖК шоты (цитрус-имбирь)",
+        "amount": 7
+      },
+      "192": {
+        "name": "Набор ЖК Шоты (Вишня+имбирь)",
+        "amount": 0
+      },
+      "291": {
+        "name": "Guarchibao дренаж (яблоко)",
+        "amount": 0
+      },
+      "50": {
+        "name": "Glatte BOTOX Ночь",
+        "amount": 633
+      },
+      "172": {
+        "name": "ЖК шоты (вишня)",
+        "amount": 14
+      },
+      "196": {
+        "name": "Guarchibao дренаж (лесные ягоды)",
+        "amount": 0
+      },
+      "292": {
+        "name": "Guarchibao дренаж (смородина-мята)",
+        "amount": 0
+      },
+      "26": {
+        "name": "Guarchibao Кофе (куркума)",
+        "amount": 0
+      },
+      "500": {
+        "name": "Guarchibao БАД дренаж лесные ягоды",
+        "amount": 0
+      },
+      "15": {
+        "name": "Guarchibao чай (яблоко-корица)",
+        "amount": 0
+      },
+      "499": {
+        "name": "ЖК БАД дренаж грейпфрут",
+        "amount": 1364
+      },
+      "370": {
+        "name": "Guarchibao Beauty Горячее обертывание",
+        "amount": 0
+      },
+      "501": {
+        "name": "ЖК БАД дренаж манго",
+        "amount": 1160
+      },
+      "314": {
+        "name": "БАД Glatte - от акне (капсулы)",
+        "amount": 77
+      },
+      "143": {
+        "name": "БАД Магний",
+        "amount": 0
+      },
+      "55": {
+        "name": "Молот Тора капсулы (14 капсул)",
+        "amount": 0
+      },
+      "158": {
+        "name": "Guarchibao дренаж (грейпфрут)",
+        "amount": 0
+      },
+      "168": {
+        "name": "X-caps (8 капсул)",
+        "amount": 0
+      },
+      "310": {
+        "name": "Glatte пенка для умывания",
+        "amount": 11
+      }
+    },
+    "7": {
+      "415": {
+        "name": "Guarchibao жидкий дренаж ( Кола)",
+        "amount": 0
+      },
+      "500": {
+        "name": "Guarchibao БАД дренаж лесные ягоды",
+        "amount": 1149
+      },
+      "171": {
+        "name": "ЖК шоты (цитрус-имбирь)",
+        "amount": 0
+      },
+      "19": {
+        "name": "Fat Burner БАД капсулы НОЧЬ (Рубин)",
+        "amount": 0
+      },
+      "16": {
+        "name": "Guarchibao чай (имбирь-лимон)",
+        "amount": 17
+      },
+      "524": {
+        "name": "Guarchibao БАД дренаж дыня арбуз",
+        "amount": 1357
+      },
+      "8": {
+        "name": "Guarchibao саше Малина",
+        "amount": 0
+      },
+      "416": {
+        "name": "Guarchibao жидкий дренаж ( Персик)",
+        "amount": 0
+      },
+      "351": {
+        "name": "Guarchibao Fat Burner БАД капсулы ДЕНЬ 60шт NEW",
+        "amount": 553
+      },
+      "383": {
+        "name": "Guarchibao Чай \"Бергамот\"",
+        "amount": 1525
+      },
+      "448": {
+        "name": "ЖК жидкий дренаж пина-колада",
+        "amount": 0
+      },
+      "92": {
+        "name": "БАД Guarchibao чай (яблоко-корица)",
+        "amount": 246
+      },
+      "414": {
+        "name": "Guarchibao Хлорофилл Мята-виноград",
+        "amount": 950
+      },
+      "377": {
+        "name": "Guarchibao Beauty  Крем от растяжек",
+        "amount": 0
+      },
+      "421": {
+        "name": "Guarchibao Набор Капсулы День+Ночь New",
+        "amount": 0
+      },
+      "354": {
+        "name": "Guarchibao Корректор аппетита 60 капсул NEW",
+        "amount": 673
+      },
+      "153": {
+        "name": "Guarchibao Коллаген (манго) стики",
+        "amount": 0
+      },
+      "95": {
+        "name": "БАД Guarchibao дренаж (клубника-киви) АПТЕКА",
+        "amount": 1021
+      },
+      "464": {
+        "name": "Guarchibao БАД Коллаген (манго) стики",
+        "amount": 642
+      },
+      "30": {
+        "name": "Guarchibao дренаж (груша)",
+        "amount": 0
+      },
+      "439": {
+        "name": "Алтай Иммунити Про",
+        "amount": 0
+      },
+      "276": {
+        "name": "БАД Guarchibao - коллаген банка (лимон)",
+        "amount": 0
+      },
+      "376": {
+        "name": "Glatte Крем для лица барьерный",
+        "amount": 0
+      },
+      "463": {
+        "name": "Guarchibao БАД Коллаген (малина) стики",
+        "amount": 634
+      },
+      "476": {
+        "name": "Guarchibao БАД дойпак дренаж манго",
+        "amount": 717
+      },
+      "483": {
+        "name": "Guarchibao БАД дренаж ананас",
+        "amount": 1173
+      },
+      "515": {
+        "name": "Guarchibao дренаж дойпак лесные ягоды двушка",
+        "amount": 0
+      },
+      "477": {
+        "name": "ЖК БАД дойпак дренаж клубника-киви",
+        "amount": 0
+      },
+      "7": {
+        "name": "Guarchibao саше Ваниль",
+        "amount": 0
+      },
+      "345": {
+        "name": "Guarchibao дренаж (апельсин Алтай)",
+        "amount": 0
+      },
+      "339": {
+        "name": "Guarchibao Шейкер Черный Новый",
+        "amount": 1
+      },
+      "502": {
+        "name": "Guarchibao БАД дренаж яблоко",
+        "amount": 480
+      },
+      "181": {
+        "name": "ZT Бад Коллаген (Collagen)",
+        "amount": 0
+      },
+      "486": {
+        "name": "Guarchibao БАД дренаж пина колада",
+        "amount": 3168
+      },
+      "29": {
+        "name": "Guarchibao дренаж (манго)",
+        "amount": 87
+      },
+      "341": {
+        "name": "Guarchibao Шейкер Бирюзовый Новый",
+        "amount": 16
+      },
+      "156": {
+        "name": "Guarchibao чай (каркадэ)",
+        "amount": 461
+      },
+      "454": {
+        "name": "Guarchibao матча с инозитолом",
+        "amount": 723
+      },
+      "456": {
+        "name": "Guarchibao саше сливки-ваниль НОВЫЙ",
+        "amount": 0
+      },
+      "451": {
+        "name": "Guarchibao саше фисташка",
+        "amount": 645
+      },
+      "491": {
+        "name": "Guarchibao БАД Дойпак дренаж лесные ягоды",
+        "amount": 15
+      },
+      "196": {
+        "name": "Guarchibao дренаж (лесные ягоды)",
+        "amount": 0
+      },
+      "292": {
+        "name": "Guarchibao дренаж (смородина-мята)",
+        "amount": 0
+      },
+      "164": {
+        "name": "Guarchibao Л карнитин",
+        "amount": 0
+      },
+      "370": {
+        "name": "Guarchibao Beauty Горячее обертывание",
+        "amount": 20
+      },
+      "504": {
+        "name": "Guarchibao БАД дренаж апельсин",
+        "amount": 1178
+      },
+      "450": {
+        "name": "Guarchibao саше клубника-банан",
+        "amount": 743
+      },
+      "371": {
+        "name": "Guarchibao Beauty Холодное обертывание",
+        "amount": 11
+      },
+      "26": {
+        "name": "Guarchibao Кофе (куркума)",
+        "amount": 51
+      },
+      "372": {
+        "name": "Guarchibao Beauty Крем антицеллюлитный",
+        "amount": 0
+      },
+      "25": {
+        "name": "Guarchibao Корректор аппетита",
+        "amount": 0
+      },
+      "278": {
+        "name": "БАД Guarchibao - коллаген банка (малина)",
+        "amount": 0
+      },
+      "344": {
+        "name": "Guarchibao Хлорофилл Мята-маракуйя",
+        "amount": 557
+      },
+      "513": {
+        "name": "Guarchibao дренаж дойпак клубника-киви двушка",
+        "amount": 0
+      },
+      "83": {
+        "name": "Guarchibao Fat Burner БАД капсулы ДЕНЬ (Рубин)",
+        "amount": 0
+      },
+      "72": {
+        "name": "БАД Guarchibao Weight Control сливки ваниль",
+        "amount": 689
+      },
+      "158": {
+        "name": "Guarchibao дренаж (грейпфрут)",
+        "amount": 0
+      },
+      "172": {
+        "name": "ЖК шоты (вишня)",
+        "amount": 0
+      },
+      "493": {
+        "name": "Guarchibao БАД Дойпак дренаж  арбуз-дыня",
+        "amount": 9
+      },
+      "275": {
+        "name": "БАД Guarchibao - коллаген банка (манго)",
+        "amount": 0
+      },
+      "73": {
+        "name": "БАД Guarchibao Weight Control ананас",
+        "amount": 320
+      },
+      "475": {
+        "name": "Guarchibao БАД дойпак дренаж клубника-киви",
+        "amount": 708
+      },
+      "375": {
+        "name": "Glatte Крем для лица с ретинолом",
+        "amount": 0
+      },
+      "373": {
+        "name": "Guarchibao Beauty Масло от растяжек",
+        "amount": 0
+      },
+      "297": {
+        "name": "ЖК дренаж (лесные ягоды)",
+        "amount": 0
+      },
+      "94": {
+        "name": "БАД Guarchibao дренаж (манго)",
+        "amount": 1424
+      },
+      "10": {
+        "name": "Guarchibao саше Шоколад",
+        "amount": 0
+      },
+      "143": {
+        "name": "БАД Магний",
+        "amount": 1
+      },
+      "455": {
+        "name": "ЖК матча",
+        "amount": 0
+      },
+      "75": {
+        "name": "БАД Guarchibao Weight Control Шоколад",
+        "amount": 454
+      },
+      "498": {
+        "name": "ЖК БАД дренаж (клубника-киви)",
+        "amount": 0
+      },
+      "510": {
+        "name": "Guarchibao дренаж ананас двушка",
+        "amount": 0
+      },
+      "346": {
+        "name": "Guarchibao дренаж (ананас Алтай)",
+        "amount": 0
+      },
+      "352": {
+        "name": "Fat Burner БАД капсулы НОЧЬ 60 шт   NEW",
+        "amount": 720
+      },
+      "457": {
+        "name": "Guarchibao саше малина НОВЫЙ",
+        "amount": 0
+      },
+      "509": {
+        "name": "Guarchibao дренаж яблоко двушка",
+        "amount": 0
+      },
+      "79": {
+        "name": "БАД Guarchibao чай (имбирь-лимон)",
+        "amount": 31
+      },
+      "74": {
+        "name": "БАД Guarchibao Weight Control малина",
+        "amount": 959
+      },
+      "28": {
+        "name": "Guarchibao дренаж (клубника-киви)",
+        "amount": 189
+      },
+      "503": {
+        "name": "Guarchibao БАД дренаж смородина-мята",
+        "amount": 1383
+      },
+      "190": {
+        "name": "ZT Бад Л-карнитин (L-carnetine)",
+        "amount": 0
+      },
+      "78": {
+        "name": "БАД Guarchibao дренаж (груша)",
+        "amount": 1879
+      },
+      "353": {
+        "name": "Guarchibao  Л-карнитин МАКС NEW",
+        "amount": 418
+      },
+      "195": {
+        "name": "Guarchibao дренаж (дыня-арбуз)",
+        "amount": 0
+      },
+      "291": {
+        "name": "Guarchibao дренаж (яблоко)",
+        "amount": 0
+      },
+      "492": {
+        "name": "Guarchibao БАД Дойпак дренаж смородина-мята",
+        "amount": 198
+      },
+      "15": {
+        "name": "Guarchibao чай (яблоко-корица)",
+        "amount": 0
+      },
+      "152": {
+        "name": "Guarchibao Коллаген (малина) стики",
+        "amount": 0
+      },
+      "342": {
+        "name": "Guarchibao Шейкер Розовый Новый",
+        "amount": 0
+      },
+      "85": {
+        "name": "БАД Guarchibao Иммунити Форте",
+        "amount": 0
+      },
+      "382": {
+        "name": "Guarchibao Чай \"Малина-мята\"",
+        "amount": 1524
+      },
+      "287": {
+        "name": "Набор \"ЖК\" Капсулы день + ночь",
+        "amount": 0
+      },
+      "9": {
+        "name": "Guarchibao саше Ананас",
+        "amount": 0
+      },
+      "340": {
+        "name": "Guarchibao Шейкер Белый Новый",
+        "amount": 65
+      },
+      "368": {
+        "name": "БАД Guarchibao Иммунити Форте NEW 60 капс",
+        "amount": 341
+      },
+      "27": {
+        "name": "Guarchibao семена ЧИА",
+        "amount": 0
+      },
+      "459": {
+        "name": "Guarchibao саше шоколад НОВЫЙ",
+        "amount": 0
+      }
+    },
+    "8": {
+      "179": {
+        "name": "ZT Бад Омега 3+ (Omega 3+)",
+        "amount": 0
+      },
+      "401": {
+        "name": "ZT Бад Д3 капли",
+        "amount": 10
+      },
+      "312": {
+        "name": "ZT БАД Витами С PRO+",
+        "amount": 425
+      },
+      "219": {
+        "name": "ZT Бад Витамин К2",
+        "amount": 0
+      },
+      "307": {
+        "name": "ZT Бад 4Магний комплекс",
+        "amount": 31
+      },
+      "186": {
+        "name": "ZT Бад Витамины для женщин (for women)",
+        "amount": 487
+      },
+      "315": {
+        "name": "ZT Бад Селен (Selenium) 410мг",
+        "amount": 2
+      },
+      "473": {
+        "name": "ZT Бад Д3 капли детские",
+        "amount": 137
+      },
+      "188": {
+        "name": "ZT Бад Кальций+D3 (Calcium D3)",
+        "amount": 1
+      },
+      "378": {
+        "name": "ZT Бад Омега 3+ NEW",
+        "amount": 0
+      },
+      "181": {
+        "name": "ZT Бад Коллаген (Collagen)",
+        "amount": 686
+      },
+      "306": {
+        "name": "ZT Бад Железо хелат",
+        "amount": 166
+      },
+      "458": {
+        "name": "ZT Бад Биотин",
+        "amount": 703
+      },
+      "295": {
+        "name": "ZT Бад Фолат",
+        "amount": 273
+      },
+      "212": {
+        "name": "ZT Бад Глюкозамин",
+        "amount": 0
+      },
+      "190": {
+        "name": "ZT Бад Л-карнитин (L-carnetine)",
+        "amount": 498
+      },
+      "209": {
+        "name": "ZT Бад Витамины для волос (for hair)",
+        "amount": 447
+      },
+      "379": {
+        "name": "ZT БАД Инозитол Про +",
+        "amount": 708
+      },
+      "270": {
+        "name": "ZT БАД Коллоидное серебро",
+        "amount": 128
+      },
+      "191": {
+        "name": "ZT Бад Магний B6",
+        "amount": 656
+      },
+      "187": {
+        "name": "ZT Бад Витамины для мужчин (For men)",
+        "amount": 0
+      },
+      "369": {
+        "name": "ZT Бад Таурин",
+        "amount": 406
+      },
+      "399": {
+        "name": "ZT Бад Глюкозамин НОВЫЙ",
+        "amount": 69
+      },
+      "182": {
+        "name": "ZT Бад Мультивитамины (MULTIVITAMINS)",
+        "amount": 92
+      },
+      "185": {
+        "name": "ZT Бад Железо (Ferrum)",
+        "amount": 808
+      },
+      "210": {
+        "name": "ZT Биотин H(B7) (Biotin)",
+        "amount": 0
+      },
+      "164": {
+        "name": "Guarchibao Л карнитин",
+        "amount": 0
+      },
+      "313": {
+        "name": "ZT БАД 5-HTP",
+        "amount": 89
+      },
+      "180": {
+        "name": "ZT Бад Д3 МАКС (D3-MAX)",
+        "amount": 0
+      },
+      "183": {
+        "name": "ZT Бад Цинк (Zinc)",
+        "amount": 0
+      },
+      "211": {
+        "name": "ZT Бад Хрома Пиколинат (Chromium)",
+        "amount": -2
+      },
+      "350": {
+        "name": "ZT Бад Д3 МАКС (D3-MAX) 120 капс.",
+        "amount": 0
+      },
+      "189": {
+        "name": "ZT Бад Витамин С",
+        "amount": 0
+      },
+      "319": {
+        "name": "ZT БАД Йод PRO+",
+        "amount": 0
+      }
+    }
+  }
+}

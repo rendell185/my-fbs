@@ -1,0 +1,129 @@
+{
+  "wb_file": "fbs_supply_WB-GI-289652934_2026-10-07.xlsx",
+  "warehouse_id": 7,
+  "warehouse": "Краер",
+  "platform": "WB",
+  "invoice": "289652934_2026-10-07[70]",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 464,
+        "amount": -4
+      },
+      {
+        "id": 463,
+        "amount": -1
+      },
+      {
+        "id": 72,
+        "amount": -1
+      },
+      {
+        "id": 74,
+        "amount": -2
+      },
+      {
+        "id": 451,
+        "amount": -5
+      },
+      {
+        "id": 450,
+        "amount": -1
+      },
+      {
+        "id": 94,
+        "amount": -3
+      },
+      {
+        "id": 95,
+        "amount": -17
+      },
+      {
+        "id": 78,
+        "amount": -16
+      },
+      {
+        "id": 524,
+        "amount": -2
+      },
+      {
+        "id": 500,
+        "amount": -19
+      },
+      {
+        "id": 503,
+        "amount": -1
+      },
+      {
+        "id": 502,
+        "amount": -2
+      },
+      {
+        "id": 483,
+        "amount": -7
+      },
+      {
+        "id": 504,
+        "amount": -5
+      },
+      {
+        "id": 16,
+        "amount": -9
+      },
+      {
+        "id": 92,
+        "amount": -5
+      },
+      {
+        "id": 454,
+        "amount": -1
+      },
+      {
+        "id": 354,
+        "amount": -1
+      },
+      {
+        "id": 475,
+        "amount": -1
+      },
+      {
+        "id": 491,
+        "amount": -4
+      },
+      {
+        "id": 351,
+        "amount": -3
+      },
+      {
+        "id": 352,
+        "amount": -2
+      },
+      {
+        "id": 344,
+        "amount": -1
+      },
+      {
+        "id": 486,
+        "amount": -11
+      },
+      {
+        "id": 340,
+        "amount": -1
+      },
+      {
+        "id": 353,
+        "amount": -1
+      },
+      {
+        "id": 143,
+        "amount": -4
+      }
+    ],
+    "invoice_number": "289652934_2026-10-07[70]",
+    "type": 3
+  },
+  "total_items": 28,
+  "total_units": 130,
+  "batch": true
+}

@@ -1,0 +1,6 @@
+2026/10/07-08:23:42.595 354c File C:\wb\browser_profiles\nowtrack\Default\Platform Notifications is locked for recovering successfully
+2026/10/07-08:23:42.595 354c Creating DB C:\wb\browser_profiles\nowtrack\Default\Platform Notifications since it was missing.
+2026/10/07-08:23:42.600 354c Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\Platform Notifications/MANIFEST-000001
+2026/10/07-08:24:13.593 3520 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Platform Notifications, waiting for background work finished
+2026/10/07-08:24:13.593 3520 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Platform Notifications, background work finished
+2026/10/07-08:24:13.593 3520 File C:\wb\browser_profiles\nowtrack\Default\Platform Notifications unlocked successfully

@@ -1,0 +1,23 @@
+{
+  "kind": "receipt",
+  "wid": 9,
+  "warehouse_folder": "атлантик",
+  "invoice": "Поставка Питер 25/11/2026 №1687",
+  "src_file": "Накладная № НФ-99 от 24.11.2026.pdf",
+  "created_at": "2026-11-25 17:05:34",
+  "contents": [
+    {
+      "id": 498,
+      "amount": 90,
+      "name": "БАД ЖК. «Дренирующий напиток DRAINAGE LIQUOR» киви-клубника, 15 саше по 5г, 0726"
+    },
+    {
+      "id": 497,
+      "amount": 90,
+      "name": "БАД ЖК. «Дренирующий напиток DRAINAGE LIQUOR» лесные ягоды, 15 саше по 5г, 0726"
+    }
+  ],
+  "total_items": 2,
+  "total_units": 180,
+  "response": {}
+}

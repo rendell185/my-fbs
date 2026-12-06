@@ -1,0 +1,29 @@
+{
+  "invoice": "[Ozon_2026-10-20] Списание FBS Озон Арго 2",
+  "warehouse": "Склад Арго",
+  "payload": {
+    "mission_id": 8,
+    "contents": [
+      {
+        "id": 458,
+        "amount": -1
+      },
+      {
+        "id": 186,
+        "amount": -1
+      },
+      {
+        "id": 379,
+        "amount": -1
+      },
+      {
+        "id": 181,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "[Ozon_2026-10-20] Списание FBS Озон Арго 2",
+    "type": 3
+  },
+  "total_items": 4,
+  "total_units": 4
+}

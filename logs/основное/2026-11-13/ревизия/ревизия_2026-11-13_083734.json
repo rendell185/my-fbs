@@ -1,0 +1,53 @@
+{
+  "kind": "revision",
+  "wid": 1,
+  "warehouse_folder": "основное",
+  "invoice": "Выравнивание ревизии 13/11/2026 Основное подразделение",
+  "src_file": "revision_Основное подразделение_2026-11-13_0729.xlsx",
+  "created_at": "2026-11-13 08:37:34",
+  "write_off": [
+    {
+      "id": 466,
+      "amount": -1,
+      "name": "Алтай ПантоПлюс"
+    },
+    {
+      "id": 469,
+      "amount": -1,
+      "name": "КЦ ФлораНорм"
+    },
+    {
+      "id": 485,
+      "amount": -4,
+      "name": "КЦ АртеВит"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 467,
+      "amount": 1,
+      "name": "Алтай МоралПроф"
+    },
+    {
+      "id": 453,
+      "amount": 1,
+      "name": "КЦ  Гастронорм"
+    },
+    {
+      "id": 484,
+      "amount": 4,
+      "name": "КЦ АденомПро"
+    },
+    {
+      "id": 481,
+      "amount": 1,
+      "name": "КЦ СусталПро"
+    }
+  ],
+  "total_write_off_items": 3,
+  "total_write_off_units": 6,
+  "total_receipt_items": 4,
+  "total_receipt_units": 7,
+  "response_write_off": {},
+  "response_receipt": {}
+}

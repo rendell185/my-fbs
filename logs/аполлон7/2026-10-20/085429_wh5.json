@@ -1,0 +1,181 @@
+{
+  "invoice": "Списание Аполлон 7 20/10/2026 ЗЯ",
+  "warehouse": "Склад Аполлон 7",
+  "payload": {
+    "mission_id": 5,
+    "contents": [
+      {
+        "id": 74,
+        "amount": -19
+      },
+      {
+        "id": 73,
+        "amount": -11
+      },
+      {
+        "id": 75,
+        "amount": -29
+      },
+      {
+        "id": 79,
+        "amount": -4
+      },
+      {
+        "id": 92,
+        "amount": -1
+      },
+      {
+        "id": 143,
+        "amount": -2
+      },
+      {
+        "id": 94,
+        "amount": -28
+      },
+      {
+        "id": 95,
+        "amount": -66
+      },
+      {
+        "id": 463,
+        "amount": -5
+      },
+      {
+        "id": 190,
+        "amount": -4
+      },
+      {
+        "id": 182,
+        "amount": -1
+      },
+      {
+        "id": 186,
+        "amount": -17
+      },
+      {
+        "id": 209,
+        "amount": -4
+      },
+      {
+        "id": 191,
+        "amount": -11
+      },
+      {
+        "id": 183,
+        "amount": -2
+      },
+      {
+        "id": 181,
+        "amount": -3
+      },
+      {
+        "id": 187,
+        "amount": -12
+      },
+      {
+        "id": 295,
+        "amount": -2
+      },
+      {
+        "id": 211,
+        "amount": -2
+      },
+      {
+        "id": 312,
+        "amount": -7
+      },
+      {
+        "id": 307,
+        "amount": -6
+      },
+      {
+        "id": 306,
+        "amount": -3
+      },
+      {
+        "id": 313,
+        "amount": -5
+      },
+      {
+        "id": 351,
+        "amount": -4
+      },
+      {
+        "id": 352,
+        "amount": -5
+      },
+      {
+        "id": 379,
+        "amount": -32
+      },
+      {
+        "id": 401,
+        "amount": -13
+      },
+      {
+        "id": 399,
+        "amount": -4
+      },
+      {
+        "id": 458,
+        "amount": -23
+      },
+      {
+        "id": 473,
+        "amount": -5
+      },
+      {
+        "id": 486,
+        "amount": -4
+      },
+      {
+        "id": 503,
+        "amount": -3
+      },
+      {
+        "id": 483,
+        "amount": -2
+      },
+      {
+        "id": 78,
+        "amount": -46
+      },
+      {
+        "id": 500,
+        "amount": -1
+      },
+      {
+        "id": 190,
+        "amount": -4
+      },
+      {
+        "id": 369,
+        "amount": -4
+      },
+      {
+        "id": 187,
+        "amount": -4
+      },
+      {
+        "id": 385,
+        "amount": -2
+      },
+      {
+        "id": 344,
+        "amount": -1
+      },
+      {
+        "id": 339,
+        "amount": -1
+      },
+      {
+        "id": 342,
+        "amount": -11
+      }
+    ],
+    "invoice_number": "Списание Аполлон 7 20/10/2026 ЗЯ",
+    "type": 3
+  },
+  "total_items": 42,
+  "total_units": 413
+}

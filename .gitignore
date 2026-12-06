@@ -1,0 +1,21 @@
+# Артефакты сборки и архивы
+output/
+*.rar
+*.zip
+
+# Драйверы и браузеры Playwright
+.local-browsers/
+playwright/driver/
+**/playwright/driver/**
+
+# Системный и кэш Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Прочее
+.DS_Store
+.idea/
+.vscode/

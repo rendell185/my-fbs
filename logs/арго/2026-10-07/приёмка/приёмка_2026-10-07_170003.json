@@ -1,0 +1,18 @@
+{
+  "kind": "receipt",
+  "wid": 8,
+  "warehouse_folder": "арго",
+  "invoice": "Поставка Питер 07/10/2026 №1652",
+  "src_file": "Накладная № НФ-800 от 06.10.2026.pdf",
+  "created_at": "2026-10-07 17:00:03",
+  "contents": [
+    {
+      "id": 181,
+      "amount": 300,
+      "name": "БАД ZT. Коллаген, 120 капс. (банка 200 мл), 0426"
+    }
+  ],
+  "total_items": 1,
+  "total_units": 300,
+  "response": {}
+}

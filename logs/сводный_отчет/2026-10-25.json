@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-25",
+  "entries": [
+    {
+      "time": "15:04:29",
+      "warehouse_id": 8,
+      "warehouse": "Склад Арго",
+      "platform": "OZON",
+      "invoice": "[Ozon_2026-10-25] Списание FBS Озон Арго",
+      "wb_file": "ozon_fbs_supply_ozls-v4UDQY9DSB73hCFU_2026-10-25.xlsx",
+      "num": "[Ozon_2026-10-25] Списание FBS Озон Арго",
+      "items": [
+        {
+          "id": 313,
+          "name": "5HTP",
+          "amount": -1
+        },
+        {
+          "id": 458,
+          "name": "Биотин Pro+",
+          "amount": -2
+        },
+        {
+          "id": 186,
+          "name": "Витамины для женщин (for women)",
+          "amount": -2
+        },
+        {
+          "id": 181,
+          "name": "Коллаген (Коллаген) новый",
+          "amount": -2
+        }
+      ],
+      "total_items": 4,
+      "total_units": 7
+    },
+    {
+      "time": "17:59:15",
+      "warehouse_id": 7,
+      "warehouse": "Краер",
+      "platform": "WB",
+      "invoice": "[299001338_2026-10-25] Списание FBS Краер 7",
+      "wb_file": "fbs_supply_WB-GI-299001338_2026-10-25.xlsx",
+      "num": "[299001338_2026-10-25] Списание FBS Краер 7",
+      "items": [
+        {
+          "id": 74,
+          "name": "Коктейль Малина",
+          "amount": -2
+        },
+        {
+          "id": 450,
+          "name": "Коктейль Клубника-Банан",
+          "amount": -1
+        },
+        {
+          "id": 524,
+          "name": "Дренаж Арбуз Дыня",
+          "amount": -1
+        },
+        {
+          "id": 502,
+          "name": "Дренаж Яблоко",
+          "amount": -2
+        },
+        {
+          "id": 475,
+          "name": "Дренаж клубника-киви дой-пак",
+          "amount": -1
+        },
+        {
+          "id": 476,
+          "name": "Дренаж манго дой-пак",
+          "amount": -1
+        },
+        {
+          "id": 486,
+          "name": "Дренаж пина-колада",
+          "amount": -1
+        }
+      ],
+      "total_items": 7,
+      "total_units": 9
+    }
+  ]
+}

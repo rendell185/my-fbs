@@ -1,0 +1,137 @@
+{
+  "wb_file": "fbs_supply_WB-GI-289379322_2026-10-08.xlsx",
+  "warehouse_id": 7,
+  "warehouse": "Краер",
+  "platform": "WB",
+  "invoice": "289379322_2026-10-08[109]",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 464,
+        "amount": -4
+      },
+      {
+        "id": 463,
+        "amount": -4
+      },
+      {
+        "id": 72,
+        "amount": -1
+      },
+      {
+        "id": 74,
+        "amount": -5
+      },
+      {
+        "id": 73,
+        "amount": -1
+      },
+      {
+        "id": 75,
+        "amount": -4
+      },
+      {
+        "id": 451,
+        "amount": -3
+      },
+      {
+        "id": 450,
+        "amount": -3
+      },
+      {
+        "id": 26,
+        "amount": -1
+      },
+      {
+        "id": 94,
+        "amount": -8
+      },
+      {
+        "id": 95,
+        "amount": -26
+      },
+      {
+        "id": 78,
+        "amount": -11
+      },
+      {
+        "id": 524,
+        "amount": -7
+      },
+      {
+        "id": 500,
+        "amount": -26
+      },
+      {
+        "id": 503,
+        "amount": -9
+      },
+      {
+        "id": 502,
+        "amount": -12
+      },
+      {
+        "id": 483,
+        "amount": -17
+      },
+      {
+        "id": 504,
+        "amount": -8
+      },
+      {
+        "id": 16,
+        "amount": -5
+      },
+      {
+        "id": 454,
+        "amount": -2
+      },
+      {
+        "id": 354,
+        "amount": -1
+      },
+      {
+        "id": 492,
+        "amount": -1
+      },
+      {
+        "id": 475,
+        "amount": -1
+      },
+      {
+        "id": 476,
+        "amount": -1
+      },
+      {
+        "id": 491,
+        "amount": -2
+      },
+      {
+        "id": 351,
+        "amount": -2
+      },
+      {
+        "id": 352,
+        "amount": -2
+      },
+      {
+        "id": 486,
+        "amount": -13
+      },
+      {
+        "id": 353,
+        "amount": -1
+      },
+      {
+        "id": 143,
+        "amount": -2
+      }
+    ],
+    "invoice_number": "289379322_2026-10-08[109]",
+    "type": 3
+  },
+  "total_items": 30,
+  "total_units": 183,
+  "batch": true
+}

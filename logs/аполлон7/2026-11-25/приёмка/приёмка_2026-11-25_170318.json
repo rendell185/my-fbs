@@ -1,0 +1,18 @@
+{
+  "kind": "receipt",
+  "wid": 5,
+  "warehouse_folder": "аполлон7",
+  "invoice": "Поставка Питер 25/11/2026 №1686",
+  "src_file": "Накладная № НФ-98 от 24.11.2026.pdf",
+  "created_at": "2026-11-25 17:03:18",
+  "contents": [
+    {
+      "id": 491,
+      "amount": 42,
+      "name": "БАД ГЧБ. «Дренирующий напиток DRAINAGE LIQUOR» со вкусом лесные ягоды, дой-пак 300г, 1026"
+    }
+  ],
+  "total_items": 1,
+  "total_units": 42,
+  "response": {}
+}

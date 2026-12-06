@@ -1,0 +1,58 @@
+{
+  "kind": "revision",
+  "wid": 9,
+  "warehouse_folder": "атлантик",
+  "invoice": "Выравнивание ревизии 13/11/2026 Атлантик",
+  "src_file": "revision_Атлантик_2026-11-13_1118.xlsx",
+  "created_at": "2026-11-13 11:34:27",
+  "write_off": [
+    {
+      "id": 496,
+      "amount": -1,
+      "name": "ЖК БАД дойпак дренаж грейпфрут"
+    },
+    {
+      "id": 177,
+      "amount": -2,
+      "name": "ЖК чай (мате)"
+    },
+    {
+      "id": 47,
+      "amount": -1,
+      "name": "Glatte крем пенка 15%"
+    },
+    {
+      "id": 499,
+      "amount": -1,
+      "name": "ЖК БАД дренаж грейпфрут"
+    },
+    {
+      "id": 384,
+      "amount": -8,
+      "name": "ЖК Чай \"Амазонский чай с жасмином"
+    },
+    {
+      "id": 173,
+      "amount": -1,
+      "name": "ЖК капсулы (ночь)"
+    },
+    {
+      "id": 497,
+      "amount": -2,
+      "name": "ЖК БАД дренаж (лесные ягоды)"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 501,
+      "amount": 1,
+      "name": "ЖК БАД дренаж манго"
+    }
+  ],
+  "total_write_off_items": 7,
+  "total_write_off_units": 16,
+  "total_receipt_items": 1,
+  "total_receipt_units": 1,
+  "response_write_off": {},
+  "response_receipt": {}
+}

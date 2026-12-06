@@ -1,0 +1,12 @@
+
+2026-10-07 05:23:42.614 [0] InitSessionLog done
+2026-10-07 05:23:42.614 [0] ReadLastSessionCommands
+2026-10-07 05:23:42.614 [0]   LegacySessionState
+2026-10-07 05:23:42.614 [1]   Init
+2026-10-07 05:23:42.614 [0]   Init done
+2026-10-07 05:23:42.614 [0]   ReadCommandsFromFile
+2026-10-07 05:23:42.614 [0]   Session file not found
+2026-10-07 05:23:42.614 [-4]   ! Read error
+2026-10-07 05:23:42.615 [1]   ReadCommandsFromFile done: -1 (0/no mraker)
+2026-10-07 05:23:42.615 [0] ReadLastSessionCommands done
+2026-10-07 05:24:13.590 [0] CommandStorageBackend done

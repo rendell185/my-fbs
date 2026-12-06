@@ -1,0 +1,158 @@
+{
+  "kind": "revision",
+  "wid": 7,
+  "warehouse_folder": "краер",
+  "invoice": "Выравнивание ревизии 01/11/2026 Краер",
+  "src_file": "revision_Краер_2026-11-01_1326.xlsx",
+  "created_at": "2026-11-01 18:33:06",
+  "write_off": [
+    {
+      "id": 16,
+      "amount": -16,
+      "name": "Guarchibao чай (имбирь-лимон)"
+    },
+    {
+      "id": 26,
+      "amount": -10,
+      "name": "Guarchibao Кофе (куркума)"
+    },
+    {
+      "id": 75,
+      "amount": -3,
+      "name": "БАД Guarchibao Weight Control Шоколад"
+    },
+    {
+      "id": 500,
+      "amount": -7,
+      "name": "Guarchibao БАД дренаж лесные ягоды"
+    },
+    {
+      "id": 72,
+      "amount": -1,
+      "name": "БАД Guarchibao Weight Control сливки ваниль"
+    },
+    {
+      "id": 475,
+      "amount": -2,
+      "name": "Guarchibao БАД дойпак дренаж клубника-киви"
+    },
+    {
+      "id": 463,
+      "amount": -3,
+      "name": "Guarchibao БАД Коллаген (малина) стики"
+    },
+    {
+      "id": 454,
+      "amount": -3,
+      "name": "Guarchibao матча с инозитолом"
+    },
+    {
+      "id": 504,
+      "amount": -6,
+      "name": "Guarchibao БАД дренаж апельсин"
+    },
+    {
+      "id": 382,
+      "amount": -11,
+      "name": "Guarchibao Чай \"Малина-мята\""
+    },
+    {
+      "id": 78,
+      "amount": -2,
+      "name": "БАД Guarchibao дренаж (груша)"
+    },
+    {
+      "id": 383,
+      "amount": -12,
+      "name": "Guarchibao Чай \"Бергамот\""
+    }
+  ],
+  "receipt": [
+    {
+      "id": 79,
+      "amount": 18,
+      "name": "БАД Guarchibao чай (имбирь-лимон)"
+    },
+    {
+      "id": 143,
+      "amount": 7,
+      "name": "БАД Магний"
+    },
+    {
+      "id": 92,
+      "amount": 3,
+      "name": "БАД Guarchibao чай (яблоко-корица)"
+    },
+    {
+      "id": 73,
+      "amount": 3,
+      "name": "БАД Guarchibao Weight Control ананас"
+    },
+    {
+      "id": 451,
+      "amount": 1,
+      "name": "Guarchibao саше фисташка"
+    },
+    {
+      "id": 156,
+      "amount": 1,
+      "name": "Guarchibao чай (каркадэ)"
+    },
+    {
+      "id": 450,
+      "amount": 1,
+      "name": "Guarchibao саше клубника-банан"
+    },
+    {
+      "id": 351,
+      "amount": 2,
+      "name": "Guarchibao Fat Burner БАД капсулы ДЕНЬ 60шт NEW"
+    },
+    {
+      "id": 344,
+      "amount": 1,
+      "name": "Guarchibao Хлорофилл Мята-маракуйя"
+    },
+    {
+      "id": 352,
+      "amount": 2,
+      "name": "Fat Burner БАД капсулы НОЧЬ 60 шт   NEW"
+    },
+    {
+      "id": 74,
+      "amount": 2,
+      "name": "БАД Guarchibao Weight Control малина"
+    },
+    {
+      "id": 476,
+      "amount": 5,
+      "name": "Guarchibao БАД дойпак дренаж манго"
+    },
+    {
+      "id": 95,
+      "amount": 6,
+      "name": "БАД Guarchibao дренаж (клубника-киви) АПТЕКА"
+    },
+    {
+      "id": 483,
+      "amount": 11,
+      "name": "Guarchibao БАД дренаж ананас"
+    },
+    {
+      "id": 524,
+      "amount": 9,
+      "name": "Guarchibao БАД дренаж дыня арбуз"
+    },
+    {
+      "id": 94,
+      "amount": 3,
+      "name": "БАД Guarchibao дренаж (манго)"
+    }
+  ],
+  "total_write_off_items": 12,
+  "total_write_off_units": 76,
+  "total_receipt_items": 16,
+  "total_receipt_units": 75,
+  "response_write_off": {},
+  "response_receipt": {}
+}

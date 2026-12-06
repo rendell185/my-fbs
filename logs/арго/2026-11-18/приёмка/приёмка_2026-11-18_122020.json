@@ -1,0 +1,18 @@
+{
+  "kind": "receipt",
+  "wid": 8,
+  "warehouse_folder": "арго",
+  "invoice": "Поставка Питер 18/11/2026 №1682",
+  "src_file": "Накладная № НФ-958 от 17.11.2026.pdf",
+  "created_at": "2026-11-18 12:20:20",
+  "contents": [
+    {
+      "id": 307,
+      "amount": 420,
+      "name": "БАД ZT. 4Магний В6 №60 (банка 200 мл), 1026"
+    }
+  ],
+  "total_items": 1,
+  "total_units": 420,
+  "response": {}
+}

@@ -1,0 +1,65 @@
+{
+  "wb_file": "ozon_fbs_supply_ozls-W5hjx3B9RP_rnwH__2026-10-01 (1).xlsx",
+  "warehouse_id": 7,
+  "warehouse": "Краер",
+  "platform": "OZON",
+  "invoice": "ozon_fbs_supply_ozls-W5hjx3B9RP_rnwH__2026-10-01 (1)",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 351,
+        "amount": -1
+      },
+      {
+        "id": 352,
+        "amount": -1
+      },
+      {
+        "id": 483,
+        "amount": -3
+      },
+      {
+        "id": 504,
+        "amount": -2
+      },
+      {
+        "id": 524,
+        "amount": -7
+      },
+      {
+        "id": 95,
+        "amount": -1
+      },
+      {
+        "id": 476,
+        "amount": -2
+      },
+      {
+        "id": 73,
+        "amount": -1
+      },
+      {
+        "id": 450,
+        "amount": -6
+      },
+      {
+        "id": 451,
+        "amount": -6
+      },
+      {
+        "id": 464,
+        "amount": -1
+      },
+      {
+        "id": 143,
+        "amount": -15
+      }
+    ],
+    "invoice_number": "ozon_fbs_supply_ozls-W5hjx3B9RP_rnwH__2026-10-01 (1)",
+    "type": 3
+  },
+  "total_items": 12,
+  "total_units": 46,
+  "batch": true
+}

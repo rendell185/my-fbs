@@ -1,0 +1,28 @@
+{
+  "kind": "revision",
+  "wid": 7,
+  "warehouse_folder": "краер",
+  "invoice": "Выравнивание ревизии 03/10/2026 Краер",
+  "src_file": "revision_Краер_2026-10-03_1406.xlsx",
+  "created_at": "2026-10-03 14:08:39",
+  "write_off": [
+    {
+      "id": 382,
+      "amount": -1400,
+      "name": "Guarchibao Чай \"Малина-мята\""
+    }
+  ],
+  "receipt": [
+    {
+      "id": 383,
+      "amount": 13880,
+      "name": "Guarchibao Чай \"Бергамот\""
+    }
+  ],
+  "total_write_off_items": 1,
+  "total_write_off_units": 1400,
+  "total_receipt_items": 1,
+  "total_receipt_units": 13880,
+  "response_write_off": {},
+  "response_receipt": {}
+}

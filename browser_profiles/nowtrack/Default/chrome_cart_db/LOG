@@ -1,0 +1,4 @@
+2026/10/07-08:23:42.244 36f8 File C:\wb\browser_profiles\nowtrack\Default\chrome_cart_db is locked for recovering successfully
+2026/10/07-08:23:42.244 36f8 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\chrome_cart_db, waiting for background work finished
+2026/10/07-08:23:42.245 36f8 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\chrome_cart_db, background work finished
+2026/10/07-08:23:42.245 36f8 File C:\wb\browser_profiles\nowtrack\Default\chrome_cart_db unlocked successfully

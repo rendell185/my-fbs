@@ -1,0 +1,18 @@
+{
+  "kind": "receipt",
+  "wid": 5,
+  "warehouse_folder": "аполлон7",
+  "invoice": "Поставка Питер 07/10/2026 №1653",
+  "src_file": "Накладная № НФ-801 от 06.10.2026.pdf",
+  "created_at": "2026-10-07 17:03:28",
+  "contents": [
+    {
+      "id": 75,
+      "amount": 192,
+      "name": "БАД Гуарчибао. Вейт Контрол (Weight Control) со вкусом шоколада (5 саше по 21,5 г), 0826"
+    }
+  ],
+  "total_items": 1,
+  "total_units": 192,
+  "response": {}
+}

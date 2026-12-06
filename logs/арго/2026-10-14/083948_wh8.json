@@ -1,0 +1,25 @@
+{
+  "wb_file": "fbs_supply_WB-GI-292510551_2026-10-13.xlsx",
+  "warehouse_id": 8,
+  "warehouse": "Склад Арго",
+  "platform": "WB",
+  "invoice": "292510551_2026-10-13[2]",
+  "payload": {
+    "mission_id": 8,
+    "contents": [
+      {
+        "id": 191,
+        "amount": -1
+      },
+      {
+        "id": 270,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "292510551_2026-10-13[2]",
+    "type": 3
+  },
+  "total_items": 2,
+  "total_units": 2,
+  "batch": true
+}

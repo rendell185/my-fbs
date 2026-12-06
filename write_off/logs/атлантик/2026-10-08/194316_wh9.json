@@ -1,0 +1,53 @@
+{
+  "wb_file": "fbs_supply_WB-GI-289904408_2026-10-08.xlsx",
+  "warehouse_id": 9,
+  "warehouse": "Склад Атлантик",
+  "platform": "WB",
+  "invoice": "289904408_2026-10-08[14]",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 314,
+        "amount": -7
+      },
+      {
+        "id": 47,
+        "amount": -1
+      },
+      {
+        "id": 495,
+        "amount": -2
+      },
+      {
+        "id": 498,
+        "amount": -1
+      },
+      {
+        "id": 499,
+        "amount": -2
+      },
+      {
+        "id": 523,
+        "amount": -1
+      },
+      {
+        "id": 501,
+        "amount": -1
+      },
+      {
+        "id": 497,
+        "amount": -2
+      },
+      {
+        "id": 505,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "289904408_2026-10-08[14]",
+    "type": 3
+  },
+  "total_items": 9,
+  "total_units": 18,
+  "batch": true
+}

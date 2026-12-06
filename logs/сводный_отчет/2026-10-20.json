@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-20",
+  "entries": [
+    {
+      "time": "19:41:22",
+      "warehouse_id": 8,
+      "warehouse": "Склад Арго",
+      "platform": "OZON",
+      "invoice": "[Ozon_2026-10-20] Списание FBS Озон Арго 2",
+      "wb_file": "ozon_fbs_supply_ozls-s3-7TXGZsAHd4SYb_2026-10-20.xlsx",
+      "num": "[Ozon_2026-10-20] Списание FBS Озон Арго 2",
+      "items": [
+        {
+          "id": 458,
+          "name": "Биотин Pro+",
+          "amount": -1
+        },
+        {
+          "id": 186,
+          "name": "Витамины для женщин (for women)",
+          "amount": -1
+        },
+        {
+          "id": 379,
+          "name": "Инозитол Про новый 2025",
+          "amount": -1
+        },
+        {
+          "id": 181,
+          "name": "Коллаген (Коллаген) новый",
+          "amount": -1
+        }
+      ],
+      "total_items": 4,
+      "total_units": 4
+    },
+    {
+      "time": "19:41:49",
+      "warehouse_id": 7,
+      "warehouse": "Краер",
+      "platform": "OZON",
+      "invoice": "[Ozon_2026-10-20] Списание FBS Озон Краер 5",
+      "wb_file": "ozon_fbs_supply_ozls-Au6dWg3tWjOQlptF_2026-10-20.xlsx",
+      "num": "[Ozon_2026-10-20] Списание FBS Озон Краер 5",
+      "items": [
+        {
+          "id": 26,
+          "name": "Coffee Antioxidant Zabaglione кофе с куркумином",
+          "amount": -1
+        },
+        {
+          "id": 352,
+          "name": "Fat Burner Day жиросжигатель 60 шт NEW",
+          "amount": -1
+        },
+        {
+          "id": 352,
+          "name": "Fat Burner Night жиросжигатель 60 шт NEW",
+          "amount": -1
+        },
+        {
+          "id": 95,
+          "name": "Дренаж Клубника-Киви",
+          "amount": -2
+        },
+        {
+          "id": 492,
+          "name": "Дренаж смородина-мята дой-пак",
+          "amount": -2
+        },
+        {
+          "id": 143,
+          "name": "Магний 1 упаковка",
+          "amount": -2
+        }
+      ],
+      "total_items": 6,
+      "total_units": 9
+    },
+    {
+      "time": "20:06:01",
+      "warehouse_id": 7,
+      "warehouse": "Краер",
+      "platform": "WB",
+      "invoice": "[295339375_2026-10-18] Списание FBS Краер 23",
+      "wb_file": "fbs_supply_WB-GI-295339375_2026-10-20.xlsx",
+      "num": "[295339375_2026-10-18] Списание FBS Краер 23",
+      "items": [
+        {
+          "id": 464,
+          "name": "Коллаген Манго",
+          "amount": -10
+        },
+        {
+          "id": 72,
+          "name": "Коктейль Сливки-Ваниль",
+          "amount": -1
+        },
+        {
+          "id": 74,
+          "name": "Коктейль Малина",
+          "amount": -1
+        },
+        {
+          "id": 95,
+          "name": "Дренаж Клубника-Киви",
+          "amount": -23
+        },
+        {
+          "id": 78,
+          "name": "Дренаж Груша",
+          "amount": -13
+        },
+        {
+          "id": 483,
+          "name": "Дренаж Ананас",
+          "amount": -10
+        },
+        {
+          "id": 92,
+          "name": "Чай Яблоко-Корица",
+          "amount": -1
+        },
+        {
+          "id": 354,
+          "name": "Appetite corrector корректор аппетита в капсулах 60к NEW",
+          "amount": -1
+        },
+        {
+          "id": 351,
+          "name": "Fat Burner Day жиросжигатель 60 шт NEW",
+          "amount": -1
+        },
+        {
+          "id": 352,
+          "name": "Fat Burner Night жиросжигатель 60 шт NEW",
+          "amount": -1
+        },
+        {
+          "id": 486,
+          "name": "Дренаж пина-колада",
+          "amount": -12
+        },
+        {
+          "id": 340,
+          "name": "Шейкер белый 600 мл",
+          "amount": -1
+        }
+      ],
+      "total_items": 12,
+      "total_units": 75
+    }
+  ]
+}

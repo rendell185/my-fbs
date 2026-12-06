@@ -1,0 +1,21 @@
+{
+  "wb_file": "fbs_supply_WB-GI-283254261_2026-09-25.xlsx",
+  "warehouse_id": 9,
+  "warehouse": "Склад Атлантик",
+  "platform": "WB",
+  "invoice": "283254261_2026-09-25[1]",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 497,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "283254261_2026-09-25[1]",
+    "type": 3
+  },
+  "total_items": 1,
+  "total_units": 1,
+  "batch": true
+}

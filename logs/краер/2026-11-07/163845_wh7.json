@@ -1,0 +1,33 @@
+{
+  "invoice": "[Ozon_2026-11-07] Списание FBS Озон Краер 9",
+  "warehouse": "Краер",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 500,
+        "amount": -4
+      },
+      {
+        "id": 464,
+        "amount": -4
+      },
+      {
+        "id": 463,
+        "amount": -4
+      },
+      {
+        "id": 504,
+        "amount": -2
+      },
+      {
+        "id": 78,
+        "amount": -4
+      }
+    ],
+    "invoice_number": "[Ozon_2026-11-07] Списание FBS Озон Краер 9",
+    "type": 3
+  },
+  "total_items": 5,
+  "total_units": 18
+}

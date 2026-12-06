@@ -1,0 +1,37 @@
+{
+  "invoice": "Списание Атлантик 8/10/2026 ФБС ОЗОН 7",
+  "warehouse": "Склад Атлантик",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 477,
+        "amount": -2
+      },
+      {
+        "id": 505,
+        "amount": -2
+      },
+      {
+        "id": 498,
+        "amount": -1
+      },
+      {
+        "id": 206,
+        "amount": -1
+      },
+      {
+        "id": 495,
+        "amount": -1
+      },
+      {
+        "id": 314,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "Списание Атлантик 8/10/2026 ФБС ОЗОН 7",
+    "type": 3
+  },
+  "total_items": 6,
+  "total_units": 8
+}

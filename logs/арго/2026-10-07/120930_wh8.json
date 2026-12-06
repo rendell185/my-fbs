@@ -1,0 +1,37 @@
+{
+  "wb_file": "ozon_fbs_supply_ozls-6FPo3hjtEhiV9Iq0_2026-10-07.xlsx",
+  "warehouse_id": 8,
+  "warehouse": "Склад Арго",
+  "platform": "OZON",
+  "invoice": "OZ-6FPo3hjtEhiV9Iq0_2026-10-07[4]",
+  "payload": {
+    "mission_id": 8,
+    "contents": [
+      {
+        "id": 458,
+        "amount": -1
+      },
+      {
+        "id": 186,
+        "amount": -1
+      },
+      {
+        "id": 379,
+        "amount": -2
+      },
+      {
+        "id": 181,
+        "amount": -1
+      },
+      {
+        "id": 307,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "OZ-6FPo3hjtEhiV9Iq0_2026-10-07[4]",
+    "type": 3
+  },
+  "total_items": 5,
+  "total_units": 6,
+  "batch": false
+}

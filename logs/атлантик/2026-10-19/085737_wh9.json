@@ -1,0 +1,25 @@
+{
+  "invoice": "Списание Атлантик 19/10/2026 ФБС 2",
+  "warehouse": "Склад Атлантик",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 499,
+        "amount": -1
+      },
+      {
+        "id": 523,
+        "amount": -1
+      },
+      {
+        "id": 496,
+        "amount": -2
+      }
+    ],
+    "invoice_number": "Списание Атлантик 19/10/2026 ФБС 2",
+    "type": 3
+  },
+  "total_items": 3,
+  "total_units": 4
+}

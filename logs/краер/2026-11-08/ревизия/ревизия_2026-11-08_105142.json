@@ -1,0 +1,148 @@
+{
+  "kind": "revision",
+  "wid": 7,
+  "warehouse_folder": "краер",
+  "invoice": "Выравнивание ревизии 08/11/2026 Краер",
+  "src_file": "Лист Microsoft Excel (3).xlsx",
+  "created_at": "2026-11-08 10:51:42",
+  "write_off": [
+    {
+      "id": 73,
+      "amount": -3,
+      "name": "БАД Guarchibao Weight Control ананас"
+    },
+    {
+      "id": 74,
+      "amount": -9,
+      "name": "БАД Guarchibao Weight Control малина"
+    },
+    {
+      "id": 78,
+      "amount": -23,
+      "name": "БАД Guarchibao дренаж (груша)"
+    },
+    {
+      "id": 92,
+      "amount": -2,
+      "name": "БАД Guarchibao чай (яблоко-корица)"
+    },
+    {
+      "id": 94,
+      "amount": -2,
+      "name": "БАД Guarchibao дренаж (манго)"
+    },
+    {
+      "id": 95,
+      "amount": -23,
+      "name": "БАД Guarchibao дренаж (клубника-киви) АПТЕКА"
+    },
+    {
+      "id": 156,
+      "amount": -21,
+      "name": "Guarchibao чай (каркадэ)"
+    },
+    {
+      "id": 351,
+      "amount": -3,
+      "name": "Guarchibao Fat Burner БАД капсулы ДЕНЬ 60шт NEW"
+    },
+    {
+      "id": 352,
+      "amount": -6,
+      "name": "Fat Burner БАД капсулы НОЧЬ 60 шт   NEW"
+    },
+    {
+      "id": 354,
+      "amount": -2,
+      "name": "Guarchibao Корректор аппетита 60 капсул NEW"
+    },
+    {
+      "id": 368,
+      "amount": -1,
+      "name": "БАД Guarchibao Иммунити Форте NEW 60 капс"
+    },
+    {
+      "id": 382,
+      "amount": -6,
+      "name": "Guarchibao Чай \"Малина-мята\""
+    },
+    {
+      "id": 383,
+      "amount": -3,
+      "name": "Guarchibao Чай \"Бергамот\""
+    },
+    {
+      "id": 450,
+      "amount": -11,
+      "name": "Guarchibao саше клубника-банан"
+    },
+    {
+      "id": 451,
+      "amount": -12,
+      "name": "Guarchibao саше фисташка"
+    },
+    {
+      "id": 463,
+      "amount": -3,
+      "name": "Guarchibao БАД Коллаген (малина) стики"
+    },
+    {
+      "id": 464,
+      "amount": -3,
+      "name": "Guarchibao БАД Коллаген (манго) стики"
+    },
+    {
+      "id": 475,
+      "amount": -34,
+      "name": "Guarchibao БАД дойпак дренаж клубника-киви"
+    },
+    {
+      "id": 483,
+      "amount": -18,
+      "name": "Guarchibao БАД дренаж ананас"
+    },
+    {
+      "id": 486,
+      "amount": -9,
+      "name": "Guarchibao БАД дренаж пина колада"
+    },
+    {
+      "id": 500,
+      "amount": -20,
+      "name": "Guarchibao БАД дренаж лесные ягоды"
+    },
+    {
+      "id": 502,
+      "amount": -6,
+      "name": "Guarchibao БАД дренаж яблоко"
+    },
+    {
+      "id": 504,
+      "amount": -4,
+      "name": "Guarchibao БАД дренаж апельсин"
+    },
+    {
+      "id": 524,
+      "amount": -3,
+      "name": "Guarchibao БАД дренаж дыня арбуз"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 72,
+      "amount": 9,
+      "name": "БАД Guarchibao Weight Control сливки ваниль"
+    },
+    {
+      "id": 75,
+      "amount": 5,
+      "name": "БАД Guarchibao Weight Control Шоколад"
+    }
+  ],
+  "total_write_off_items": 24,
+  "total_write_off_units": 227,
+  "total_receipt_items": 2,
+  "total_receipt_units": 14,
+  "response_write_off": {},
+  "response_receipt": {}
+}

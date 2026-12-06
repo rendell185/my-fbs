@@ -1,0 +1,58 @@
+{
+  "kind": "revision",
+  "wid": 9,
+  "warehouse_folder": "атлантик",
+  "invoice": "Выравнивание ревизии 06/11/2026 Атлантик",
+  "src_file": "revision_Атлантик_2026-11-06_1947.xlsx",
+  "created_at": "2026-11-06 20:06:24",
+  "write_off": [
+    {
+      "id": 505,
+      "amount": -1,
+      "name": "ЖК БАД дренаж дыня"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 314,
+      "amount": 2,
+      "name": "БАД Glatte - от акне (капсулы)"
+    },
+    {
+      "id": 496,
+      "amount": 3,
+      "name": "ЖК БАД дойпак дренаж грейпфрут"
+    },
+    {
+      "id": 206,
+      "amount": 2,
+      "name": "Glatte - сыворотка Анти акне"
+    },
+    {
+      "id": 176,
+      "amount": 2,
+      "name": "ЖК капсулы (день)"
+    },
+    {
+      "id": 523,
+      "amount": 1,
+      "name": "ЖК БАД дренаж груша"
+    },
+    {
+      "id": 497,
+      "amount": 1,
+      "name": "ЖК БАД дренаж (лесные ягоды)"
+    },
+    {
+      "id": 501,
+      "amount": 2,
+      "name": "ЖК БАД дренаж манго"
+    }
+  ],
+  "total_write_off_items": 1,
+  "total_write_off_units": 1,
+  "total_receipt_items": 7,
+  "total_receipt_units": 13,
+  "response_write_off": {},
+  "response_receipt": {}
+}

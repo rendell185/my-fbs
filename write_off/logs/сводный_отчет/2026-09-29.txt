@@ -1,0 +1,54 @@
+========================================================================
+  СВОДНЫЙ ОТЧЁТ ЗА 29.09.2026
+========================================================================
+
+#1  [11:53:57]  WB  Склад Аполлон 7  —  Заказы ЗЯ 28.09
+     Файл: Заказы ЗЯ 28.09.xlsx
+     Позиций: 35,  единиц: 485
+
+       ID 74      -28   Guarchibao Коктейль д/похудения Малина 5шт
+       ID 73       -6   Guarchibao Коктейль д/похудения Ананас 5шт
+       ID 75       -4   Guarchibao Коктейль д/похудения Шоколад 5шт
+       ID 79       -3   Guarchibao БАД чай Детокс Экспресс Очищение Имбирь-лимон 1,5гр*20
+       ID 92       -1   Guarchibao Detox extra herbal tea БАД к пище Яблоко-Корица 20пакетиков
+       ID 143     -15   Guarchibao Mg Soluble БАД к пище 15саше
+       ID 94      -32   Guarchibao Drainage Liquor БАД к пище напиток д/уменьшения объёмов и снятия отёков Манго 15саше
+       ID 95      -90   Guarchibao Drainage Liquor БАД к пище напиток д/уменьшения объёмов и снятия отёков клубника-киви 15с
+       ID 463      -4   Guarchibao БАД Collagen Powder Drinkable Raspberry 15шт
+       ID 185     -10   Zolten Tabs БАД Ferrum+ 60капс
+       ID 190      -8   Zolten Tabs БАД L-carnetine 90шт
+       ID 182     -11   Zolten Tabs БАД Multivitamins 60шт
+       ID 186     -34   Zolten Tabs БАД For women 60шт
+       ID 191     -21   Zolten Tabs БАД Magnesium B6 120шт
+       ID 183      -9   Zolten Tabs  БАД Zinc 90шт
+       ID 181      -1   Zolten Tabs БАД Collagen 120шт
+       ID 187     -14   Zolten Tabs БАД For men 90шт
+       ID 295      -2   Zolten Tabs  БАД Folate 90шт
+       ID 211      -5   Zolten Tabs БАД Chromium picolinate 90шт
+       ID 312      -3   Zolten Tabs Бад Vitamin C Pro+ 90капс
+       ID 307     -15   Zolten Tabs Бад 4Магний Комплекс 60капс
+       ID 306      -5   Zolten Tabs Бад Железо 60капс
+       ID 313      -7   Zolten Tabs Бад 5-HTP Комплекс 60капс
+       ID 369      -1   Zolten Tabs Таурин 90капс
+       ID 379     -75   Zolten Tabs БАД Инозитол Pro+ 60капс
+       ID 401      -4   Zolten Tabs БАД D3 30мл
+       ID 458     -12   Zolten tabs БАД ZT Biotin+ 60капс
+       ID 486      -4   Guarchibao Напиток д/уменьшения объемов и снятия отеков Пина колада 15шт
+       ID 503      -1   GUARCHIBAO BEAUTY БАД Напиток Drainage liquor Смородина-мята 15шт
+       ID 504      -3   GUARCHIBAO BEAUTY БАД Напиток Drainage liquor Апельсин 15шт
+       ID 493      -2   GUARCHIBAO BEAUTY БАД Напиток Drainage liquor Арбуз-дыня 300гр
+       ID 500      -1   GUARCHIBAO BEAUTY БАД Напиток Drainage liquor Лесные ягоды 300гр
+       ID 344     -35   Guarchibao Хлорофилл жидкий Маракуйя 500мл
+       ID 414     -11   Guarchibao БАД Chlorophyll Mint&Grape Flavor 500мл
+       ID 342      -8   Guarchibao Шейкер Розовый 600мл
+       -------------------------------------------------------
+       Итого: 35 позиций, 485 единиц
+
+
+========================================================================
+  ИТОГИ ПО СКЛАДАМ
+========================================================================
+  Склад Аполлон 7      партий:   1   позиций:   35   единиц:   485
+  --------------------------------------------------------------
+  ВСЕГО                партий:   1   позиций:   35   единиц:   485
+========================================================================

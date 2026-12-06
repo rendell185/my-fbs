@@ -1,0 +1,6 @@
+2026/10/07-08:23:42.599 3618 File C:\wb\browser_profiles\nowtrack\Default\shared_proto_db\metadata is locked for recovering successfully
+2026/10/07-08:23:42.599 3618 Creating DB C:\wb\browser_profiles\nowtrack\Default\shared_proto_db\metadata since it was missing.
+2026/10/07-08:23:42.617 3618 Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/10/07-08:24:13.621 3520 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\shared_proto_db\metadata, waiting for background work finished
+2026/10/07-08:24:13.621 3520 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\shared_proto_db\metadata, background work finished
+2026/10/07-08:24:13.621 3520 File C:\wb\browser_profiles\nowtrack\Default\shared_proto_db\metadata unlocked successfully

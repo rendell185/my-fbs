@@ -1,0 +1,6 @@
+2026/10/07-08:23:43.492 3520 File C:\wb\browser_profiles\nowtrack\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb is locked for recovering successfully
+2026/10/07-08:23:43.492 3520 Creating DB C:\wb\browser_profiles\nowtrack\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb since it was missing.
+2026/10/07-08:23:43.499 3520 Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/07-08:24:13.593 d90 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb, waiting for background work finished
+2026/10/07-08:24:13.593 d90 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb, background work finished
+2026/10/07-08:24:13.593 d90 File C:\wb\browser_profiles\nowtrack\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb unlocked successfully

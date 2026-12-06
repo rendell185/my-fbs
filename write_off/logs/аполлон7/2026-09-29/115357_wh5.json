@@ -1,0 +1,157 @@
+{
+  "wb_file": "Заказы ЗЯ 28.09.xlsx",
+  "warehouse_id": 5,
+  "warehouse": "Склад Аполлон 7",
+  "platform": "WB",
+  "invoice": "Заказы ЗЯ 28.09",
+  "payload": {
+    "mission_id": 5,
+    "contents": [
+      {
+        "id": 74,
+        "amount": -28
+      },
+      {
+        "id": 73,
+        "amount": -6
+      },
+      {
+        "id": 75,
+        "amount": -4
+      },
+      {
+        "id": 79,
+        "amount": -3
+      },
+      {
+        "id": 92,
+        "amount": -1
+      },
+      {
+        "id": 143,
+        "amount": -15
+      },
+      {
+        "id": 94,
+        "amount": -32
+      },
+      {
+        "id": 95,
+        "amount": -90
+      },
+      {
+        "id": 463,
+        "amount": -4
+      },
+      {
+        "id": 185,
+        "amount": -10
+      },
+      {
+        "id": 190,
+        "amount": -8
+      },
+      {
+        "id": 182,
+        "amount": -11
+      },
+      {
+        "id": 186,
+        "amount": -34
+      },
+      {
+        "id": 191,
+        "amount": -21
+      },
+      {
+        "id": 183,
+        "amount": -9
+      },
+      {
+        "id": 181,
+        "amount": -1
+      },
+      {
+        "id": 187,
+        "amount": -14
+      },
+      {
+        "id": 295,
+        "amount": -2
+      },
+      {
+        "id": 211,
+        "amount": -5
+      },
+      {
+        "id": 312,
+        "amount": -3
+      },
+      {
+        "id": 307,
+        "amount": -15
+      },
+      {
+        "id": 306,
+        "amount": -5
+      },
+      {
+        "id": 313,
+        "amount": -7
+      },
+      {
+        "id": 369,
+        "amount": -1
+      },
+      {
+        "id": 379,
+        "amount": -75
+      },
+      {
+        "id": 401,
+        "amount": -4
+      },
+      {
+        "id": 458,
+        "amount": -12
+      },
+      {
+        "id": 486,
+        "amount": -4
+      },
+      {
+        "id": 503,
+        "amount": -1
+      },
+      {
+        "id": 504,
+        "amount": -3
+      },
+      {
+        "id": 493,
+        "amount": -2
+      },
+      {
+        "id": 500,
+        "amount": -1
+      },
+      {
+        "id": 344,
+        "amount": -35
+      },
+      {
+        "id": 414,
+        "amount": -11
+      },
+      {
+        "id": 342,
+        "amount": -8
+      }
+    ],
+    "invoice_number": "Заказы ЗЯ 28.09",
+    "type": 3
+  },
+  "total_items": 35,
+  "total_units": 485,
+  "batch": false
+}

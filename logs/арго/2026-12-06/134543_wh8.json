@@ -1,0 +1,21 @@
+{
+  "invoice": "06/12/2026 Списание ВБ ФБС Арго 4",
+  "warehouse": "Склад Арго",
+  "payload": {
+    "mission_id": 8,
+    "contents": [
+      {
+        "id": 473,
+        "amount": -3
+      },
+      {
+        "id": 190,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "06/12/2026 Списание ВБ ФБС Арго 4",
+    "type": 3
+  },
+  "total_items": 2,
+  "total_units": 4
+}

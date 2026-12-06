@@ -1,0 +1,6 @@
+2026/10/07-08:23:42.583 3520 File C:\wb\browser_profiles\nowtrack\Default\Extension Scripts is locked for recovering successfully
+2026/10/07-08:23:42.583 3520 Creating DB C:\wb\browser_profiles\nowtrack\Default\Extension Scripts since it was missing.
+2026/10/07-08:23:42.587 3520 Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\Extension Scripts/MANIFEST-000001
+2026/10/07-08:24:13.583 2db8 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Extension Scripts, waiting for background work finished
+2026/10/07-08:24:13.583 2db8 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Extension Scripts, background work finished
+2026/10/07-08:24:13.583 2db8 File C:\wb\browser_profiles\nowtrack\Default\Extension Scripts unlocked successfully

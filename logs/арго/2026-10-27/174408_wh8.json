@@ -1,0 +1,57 @@
+{
+  "invoice": "[300085977_2026-10-27] Списание FBS Арго [16]",
+  "warehouse": "Склад Арго",
+  "payload": {
+    "mission_id": 8,
+    "contents": [
+      {
+        "id": 458,
+        "amount": -5
+      },
+      {
+        "id": 181,
+        "amount": -5
+      },
+      {
+        "id": 212,
+        "amount": -1
+      },
+      {
+        "id": 209,
+        "amount": -3
+      },
+      {
+        "id": 379,
+        "amount": -1
+      },
+      {
+        "id": 186,
+        "amount": -6
+      },
+      {
+        "id": 190,
+        "amount": -1
+      },
+      {
+        "id": 191,
+        "amount": -1
+      },
+      {
+        "id": 182,
+        "amount": -1
+      },
+      {
+        "id": 270,
+        "amount": -2
+      },
+      {
+        "id": 369,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "[300085977_2026-10-27] Списание FBS Арго [16]",
+    "type": 3
+  },
+  "total_items": 11,
+  "total_units": 27
+}

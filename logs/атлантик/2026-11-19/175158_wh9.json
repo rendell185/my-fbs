@@ -1,0 +1,57 @@
+{
+  "invoice": "[315641521_2026-11-19] Списание FBS Атлантик [14]",
+  "warehouse": "Склад Атлантик",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 47,
+        "amount": -2
+      },
+      {
+        "id": 176,
+        "amount": -3
+      },
+      {
+        "id": 173,
+        "amount": -3
+      },
+      {
+        "id": 496,
+        "amount": -2
+      },
+      {
+        "id": 177,
+        "amount": -1
+      },
+      {
+        "id": 384,
+        "amount": -1
+      },
+      {
+        "id": 498,
+        "amount": -5
+      },
+      {
+        "id": 499,
+        "amount": -2
+      },
+      {
+        "id": 523,
+        "amount": -1
+      },
+      {
+        "id": 501,
+        "amount": -2
+      },
+      {
+        "id": 505,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "[315641521_2026-11-19] Списание FBS Атлантик [14]",
+    "type": 3
+  },
+  "total_items": 11,
+  "total_units": 23
+}

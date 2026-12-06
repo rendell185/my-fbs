@@ -1,0 +1,53 @@
+{
+  "kind": "revision",
+  "wid": 1,
+  "warehouse_folder": "основное",
+  "invoice": "Выравнивание ревизии 01/11/2026 Основное подразделение",
+  "src_file": "revision_Основное подразделение_2026-11-01_1757.xlsx",
+  "created_at": "2026-11-01 18:44:20",
+  "write_off": [
+    {
+      "id": 489,
+      "amount": -1,
+      "name": "КЦ Ритмокс"
+    },
+    {
+      "id": 484,
+      "amount": -2,
+      "name": "КЦ АденомПро"
+    },
+    {
+      "id": 481,
+      "amount": -3,
+      "name": "КЦ СусталПро"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 482,
+      "amount": 2,
+      "name": "КЦ ИммунитиПро"
+    },
+    {
+      "id": 469,
+      "amount": 1,
+      "name": "КЦ ФлораНорм"
+    },
+    {
+      "id": 77,
+      "amount": 1,
+      "name": "Аликапс №12"
+    },
+    {
+      "id": 485,
+      "amount": 1,
+      "name": "КЦ АртеВит"
+    }
+  ],
+  "total_write_off_items": 3,
+  "total_write_off_units": 6,
+  "total_receipt_items": 4,
+  "total_receipt_units": 5,
+  "response_write_off": {},
+  "response_receipt": {}
+}

@@ -1,0 +1,33 @@
+{
+  "invoice": "[Ozon_2026-11-07] Списание FBS Озон Атлантик 10",
+  "warehouse": "Склад Атлантик",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 499,
+        "amount": -4
+      },
+      {
+        "id": 523,
+        "amount": -4
+      },
+      {
+        "id": 206,
+        "amount": -1
+      },
+      {
+        "id": 496,
+        "amount": -5
+      },
+      {
+        "id": 50,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "[Ozon_2026-11-07] Списание FBS Озон Атлантик 10",
+    "type": 3
+  },
+  "total_items": 5,
+  "total_units": 15
+}

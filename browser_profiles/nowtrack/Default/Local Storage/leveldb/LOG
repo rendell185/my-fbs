@@ -1,0 +1,6 @@
+2026/10/07-08:23:42.266 1dc0 File C:\wb\browser_profiles\nowtrack\Default\Local Storage\leveldb is locked for recovering successfully
+2026/10/07-08:23:42.270 1dc0 Creating DB C:\wb\browser_profiles\nowtrack\Default\Local Storage\leveldb since it was missing.
+2026/10/07-08:23:42.280 1dc0 Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/07-08:24:13.604 431c Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Local Storage\leveldb, waiting for background work finished
+2026/10/07-08:24:13.604 431c Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Local Storage\leveldb, background work finished
+2026/10/07-08:24:13.607 431c File C:\wb\browser_profiles\nowtrack\Default\Local Storage\leveldb unlocked successfully

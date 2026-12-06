@@ -1,0 +1,43 @@
+{
+  "kind": "revision",
+  "wid": 8,
+  "warehouse_folder": "арго",
+  "invoice": "Выравнивание ревизии 13/11/2026 Арго",
+  "src_file": "revision_Арго_2026-11-13_0731.xlsx",
+  "created_at": "2026-11-13 08:55:29",
+  "write_off": [
+    {
+      "id": 399,
+      "amount": -3,
+      "name": "ZT Бад Глюкозамин НОВЫЙ"
+    },
+    {
+      "id": 270,
+      "amount": -45,
+      "name": "ZT БАД Коллоидное серебро"
+    },
+    {
+      "id": 209,
+      "amount": -50,
+      "name": "ZT Бад Витамины для волос (for hair)"
+    },
+    {
+      "id": 379,
+      "amount": -35,
+      "name": "ZT БАД Инозитол Про +"
+    }
+  ],
+  "receipt": [
+    {
+      "id": 190,
+      "amount": 1,
+      "name": "ZT Бад Л-карнитин (L-carnetine)"
+    }
+  ],
+  "total_write_off_items": 4,
+  "total_write_off_units": 133,
+  "total_receipt_items": 1,
+  "total_receipt_units": 1,
+  "response_write_off": {},
+  "response_receipt": {}
+}

@@ -1,0 +1,65 @@
+{
+  "invoice": "Списание Краер 8/10/2026 ФБС ОЗОН 17",
+  "warehouse": "Краер",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 524,
+        "amount": -4
+      },
+      {
+        "id": 351,
+        "amount": -2
+      },
+      {
+        "id": 352,
+        "amount": -2
+      },
+      {
+        "id": 94,
+        "amount": -2
+      },
+      {
+        "id": 143,
+        "amount": -3
+      },
+      {
+        "id": 454,
+        "amount": -1
+      },
+      {
+        "id": 504,
+        "amount": -4
+      },
+      {
+        "id": 475,
+        "amount": -2
+      },
+      {
+        "id": 483,
+        "amount": -5
+      },
+      {
+        "id": 16,
+        "amount": -2
+      },
+      {
+        "id": 464,
+        "amount": -1
+      },
+      {
+        "id": 95,
+        "amount": -1
+      },
+      {
+        "id": 491,
+        "amount": -2
+      }
+    ],
+    "invoice_number": "Списание Краер 8/10/2026 ФБС ОЗОН 17",
+    "type": 3
+  },
+  "total_items": 13,
+  "total_units": 31
+}

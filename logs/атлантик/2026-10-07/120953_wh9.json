@@ -1,0 +1,41 @@
+{
+  "wb_file": "ozon_fbs_supply_ozls-ev5kEXkHchqyxxKc_2026-10-07.xlsx",
+  "warehouse_id": 9,
+  "warehouse": "Склад Атлантик",
+  "platform": "OZON",
+  "invoice": "OZ-ev5kEXkHchqyxxKc_2026-10-07[7]",
+  "payload": {
+    "mission_id": 9,
+    "contents": [
+      {
+        "id": 314,
+        "amount": -1
+      },
+      {
+        "id": 495,
+        "amount": -2
+      },
+      {
+        "id": 477,
+        "amount": -1
+      },
+      {
+        "id": 505,
+        "amount": -1
+      },
+      {
+        "id": 498,
+        "amount": -2
+      },
+      {
+        "id": 50,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "OZ-ev5kEXkHchqyxxKc_2026-10-07[7]",
+    "type": 3
+  },
+  "total_items": 6,
+  "total_units": 8,
+  "batch": false
+}

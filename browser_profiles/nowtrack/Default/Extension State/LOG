@@ -1,0 +1,6 @@
+2026/10/07-08:23:42.783 354c File C:\wb\browser_profiles\nowtrack\Default\Extension State is locked for recovering successfully
+2026/10/07-08:23:42.783 354c Creating DB C:\wb\browser_profiles\nowtrack\Default\Extension State since it was missing.
+2026/10/07-08:23:42.813 354c Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\Extension State/MANIFEST-000001
+2026/10/07-08:24:13.584 2db8 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Extension State, waiting for background work finished
+2026/10/07-08:24:13.584 2db8 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Extension State, background work finished
+2026/10/07-08:24:13.584 2db8 File C:\wb\browser_profiles\nowtrack\Default\Extension State unlocked successfully

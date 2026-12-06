@@ -1,0 +1,18 @@
+{
+  "kind": "receipt",
+  "wid": 7,
+  "warehouse_folder": "краер",
+  "invoice": "Поставка Питер 18/11/2026 №1680",
+  "src_file": "Накладная № НФ-956 от 17.11.2026.pdf",
+  "created_at": "2026-11-18 12:16:50",
+  "contents": [
+    {
+      "id": 351,
+      "amount": 120,
+      "name": "БАД ГЧБ. Фэт Бернер День, 60 капс., 1225"
+    }
+  ],
+  "total_items": 1,
+  "total_units": 120,
+  "response": {}
+}

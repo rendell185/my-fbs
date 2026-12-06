@@ -1,0 +1,52 @@
+
+2026-10-07 05:23:42.232 [0] InitSessionLog done
+2026-10-07 05:23:42.232 [1] New session 25.10.3.1021 (spaces: 1)
+2026-10-07 05:23:42.232 [0] ScheduleResetCommands
+2026-10-07 05:23:42.232 [0] ClearPendingCommands
+2026-10-07 05:23:42.577 [0] RegisterProfile background mode
+2026-10-07 05:23:42.588 [1] AddKeepAlive: keep_alives=2
+2026-10-07 05:23:42.588 [0] Request last session windows
+2026-10-07 05:23:42.588 [0] ReadLastSessionCommands
+2026-10-07 05:23:42.588 [0]   LegacySessionState
+2026-10-07 05:23:42.588 [1]   Init
+2026-10-07 05:23:42.588 [0]   Init done
+2026-10-07 05:23:42.588 [0]   ReadCommandsFromFile
+2026-10-07 05:23:42.588 [0]   Session file not found
+2026-10-07 05:23:42.588 [-4]   ! Read error
+2026-10-07 05:23:42.588 [1]   ReadCommandsFromFile done: -1 (0/no mraker)
+2026-10-07 05:23:42.588 [0] ReadLastSessionCommands done
+2026-10-07 05:23:42.588 [1] GetLastSession synchronously
+2026-10-07 05:23:42.604 [0] OnGotSession: windows=0, tabs=0, pinned=0, ignored=0, ignored_pinned=0, spaces=0
+2026-10-07 05:23:42.604 [0] IsReadyToProcessSessionWindows
+2026-10-07 05:23:42.611 [0] IsReadyToProcessSessionWindows
+2026-10-07 05:23:42.612 [0] OnGotSession(apps): windows=0, tabs=0, pinned=0, ignored=0, ignored_pinned=0, spaces=0
+2026-10-07 05:23:42.612 [1] IsReadyToProcessSessionWindows
+2026-10-07 05:23:42.612 [0] GetLastSession synchronously done
+2026-10-07 05:23:42.612 [0] No pinned tabs
+2026-10-07 05:23:42.614 [1] AddKeepAlive: keep_alives=2
+2026-10-07 05:23:42.663 [0] WindowOpened
+2026-10-07 05:23:42.663 [1] OnSpaceAdded: 2106591792
+2026-10-07 05:23:42.663 [1] OnActiveSpaceChanged
+2026-10-07 05:23:42.680 [1] OnTabInsertedAt: tabs=1, pinned=0, space=2106591792
+2026-10-07 05:23:42.681 [0] ActiveTabChanged
+2026-10-07 05:23:42.692 [0] ! SkipEntry
+2026-10-07 05:23:42.708 [0] Session restored
+2026-10-07 05:23:42.712 [0] OnWindowsAndTabsRestored
+2026-10-07 05:23:42.712 [0] ! LostTabs=5; LostPinnedTabs=1
+2026-10-07 05:23:42.712 [0] ! Tabs cannot be restored
+2026-10-07 05:23:42.712 [1] RemoveKeepAlive: keep_alives=1
+2026-10-07 05:23:42.713 [1] Launch
+2026-10-07 05:23:45.712 [37] AppendCommandsWithReset
+2026-10-07 05:23:45.712 [0] TruncateOrOpenFile
+2026-10-07 05:23:45.712 [0] OpenAndWriteHeader
+2026-10-07 05:23:45.712 [0] OpenAndWriteHeader done
+2026-10-07 05:23:45.712 [0] TruncateOrOpenFile done
+2026-10-07 05:23:45.714 [18] AddKeepAlive: keep_alives=2
+2026-10-07 05:23:45.714 [18] RemoveKeepAlive: keep_alives=1
+2026-10-07 05:23:50.491 [5] AppendCommands
+2026-10-07 05:23:54.739 [4] AppendCommands
+2026-10-07 05:24:01.632 [2] AppendCommands
+2026-10-07 05:24:04.176 [3] AppendCommands
+2026-10-07 05:24:06.730 [4] AppendCommands
+2026-10-07 05:24:10.076 [3] AppendCommands
+2026-10-07 05:24:13.519 [0] CommandStorageBackend done

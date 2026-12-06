@@ -1,0 +1,6 @@
+2026/10/07-08:23:42.719 1dc0 File C:\wb\browser_profiles\nowtrack\Default\Session Storage is locked for recovering successfully
+2026/10/07-08:23:42.719 1dc0 Creating DB C:\wb\browser_profiles\nowtrack\Default\Session Storage since it was missing.
+2026/10/07-08:23:42.740 1dc0 Reusing MANIFEST C:\wb\browser_profiles\nowtrack\Default\Session Storage/MANIFEST-000001
+2026/10/07-08:24:13.608 1dc0 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Session Storage, waiting for background work finished
+2026/10/07-08:24:13.608 1dc0 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\Session Storage, background work finished
+2026/10/07-08:24:13.609 1dc0 File C:\wb\browser_profiles\nowtrack\Default\Session Storage unlocked successfully

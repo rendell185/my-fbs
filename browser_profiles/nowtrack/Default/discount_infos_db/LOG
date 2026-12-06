@@ -1,0 +1,4 @@
+2026/10/07-08:23:42.238 2b60 File C:\wb\browser_profiles\nowtrack\Default\discount_infos_db is locked for recovering successfully
+2026/10/07-08:23:42.239 2b60 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\discount_infos_db, waiting for background work finished
+2026/10/07-08:23:42.239 2b60 Deletion DBImpl for C:\wb\browser_profiles\nowtrack\Default\discount_infos_db, background work finished
+2026/10/07-08:23:42.239 2b60 File C:\wb\browser_profiles\nowtrack\Default\discount_infos_db unlocked successfully

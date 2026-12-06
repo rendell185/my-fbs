@@ -1,0 +1,87 @@
+{
+  "kind": "revision",
+  "wid": 8,
+  "warehouse_folder": "арго",
+  "invoice": "Выравнивание ревизии 09/10/2026 Арго",
+  "src_file": "revision_Арго_2026-10-09_1347.xlsx",
+  "created_at": "2026-10-09 13:49:02",
+  "write_off": [
+    {
+      "id": 181,
+      "amount": -14,
+      "name": "ZT Бад Коллаген (Collagen)"
+    },
+    {
+      "id": 185,
+      "amount": -1,
+      "name": "ZT Бад Железо (Ferrum)"
+    },
+    {
+      "id": 186,
+      "amount": -5,
+      "name": "ZT Бад Витамины для женщин (for women)"
+    },
+    {
+      "id": 190,
+      "amount": -2,
+      "name": "ZT Бад Л-карнитин (L-carnetine)"
+    },
+    {
+      "id": 191,
+      "amount": -3,
+      "name": "ZT Бад Магний B6"
+    },
+    {
+      "id": 209,
+      "amount": -1,
+      "name": "ZT Бад Витамины для волос (for hair)"
+    },
+    {
+      "id": 211,
+      "amount": -2,
+      "name": "ZT Бад Хрома Пиколинат (Chromium)"
+    },
+    {
+      "id": 270,
+      "amount": -3,
+      "name": "ZT БАД Коллоидное серебро"
+    },
+    {
+      "id": 295,
+      "amount": -2,
+      "name": "ZT Бад Фолат"
+    },
+    {
+      "id": 307,
+      "amount": -2,
+      "name": "ZT Бад 4Магний комплекс"
+    },
+    {
+      "id": 312,
+      "amount": -1,
+      "name": "ZT БАД Витами С PRO+"
+    },
+    {
+      "id": 369,
+      "amount": -5,
+      "name": "ZT Бад Таурин"
+    },
+    {
+      "id": 379,
+      "amount": -2,
+      "name": "ZT БАД Инозитол Про +"
+    },
+    {
+      "id": 458,
+      "amount": -9,
+      "name": "ZT Бад Биотин"
+    }
+  ],
+  "receipt": [],
+  "total_write_off_items": 14,
+  "total_write_off_units": 52,
+  "total_receipt_items": 0,
+  "total_receipt_units": 0,
+  "response_write_off": {},
+  "response_receipt": {}
+}

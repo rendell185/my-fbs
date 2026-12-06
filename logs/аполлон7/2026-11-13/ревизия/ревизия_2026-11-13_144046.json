@@ -1,0 +1,22 @@
+{
+  "kind": "revision",
+  "wid": 5,
+  "warehouse_folder": "аполлон7",
+  "invoice": "Выравнивание ревизии 13/11/2026 Аполлон 7",
+  "src_file": "revision_Аполлон 7_2026-11-13_1134.xlsx",
+  "created_at": "2026-11-13 14:40:46",
+  "write_off": [
+    {
+      "id": 209,
+      "amount": -29,
+      "name": "ZT Бад Витамины для волос (for hair)"
+    }
+  ],
+  "receipt": [],
+  "total_write_off_items": 1,
+  "total_write_off_units": 29,
+  "total_receipt_items": 0,
+  "total_receipt_units": 0,
+  "response_write_off": {},
+  "response_receipt": {}
+}

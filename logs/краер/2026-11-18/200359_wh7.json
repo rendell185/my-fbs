@@ -1,0 +1,65 @@
+{
+  "invoice": "18/11/2026 Списание ФБС Краер 23",
+  "warehouse": "Краер",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 451,
+        "amount": -1
+      },
+      {
+        "id": 450,
+        "amount": -1
+      },
+      {
+        "id": 94,
+        "amount": -2
+      },
+      {
+        "id": 78,
+        "amount": -2
+      },
+      {
+        "id": 524,
+        "amount": -4
+      },
+      {
+        "id": 503,
+        "amount": -10
+      },
+      {
+        "id": 382,
+        "amount": -2
+      },
+      {
+        "id": 454,
+        "amount": -1
+      },
+      {
+        "id": 354,
+        "amount": -2
+      },
+      {
+        "id": 491,
+        "amount": -4
+      },
+      {
+        "id": 493,
+        "amount": -2
+      },
+      {
+        "id": 351,
+        "amount": -1
+      },
+      {
+        "id": 352,
+        "amount": -1
+      }
+    ],
+    "invoice_number": "18/11/2026 Списание ФБС Краер 23",
+    "type": 3
+  },
+  "total_items": 13,
+  "total_units": 33
+}

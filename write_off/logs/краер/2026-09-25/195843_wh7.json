@@ -1,0 +1,97 @@
+{
+  "wb_file": "fbs_supply_WB-GI-283248860_2026-09-25.xlsx",
+  "warehouse_id": 7,
+  "warehouse": "Краер",
+  "platform": "WB",
+  "invoice": "283248860_2026-09-25[26]",
+  "payload": {
+    "mission_id": 7,
+    "contents": [
+      {
+        "id": 464,
+        "amount": -2
+      },
+      {
+        "id": 463,
+        "amount": -2
+      },
+      {
+        "id": 74,
+        "amount": -4
+      },
+      {
+        "id": 75,
+        "amount": -1
+      },
+      {
+        "id": 451,
+        "amount": -1
+      },
+      {
+        "id": 450,
+        "amount": -1
+      },
+      {
+        "id": 26,
+        "amount": -1
+      },
+      {
+        "id": 94,
+        "amount": -1
+      },
+      {
+        "id": 95,
+        "amount": -5
+      },
+      {
+        "id": 78,
+        "amount": -7
+      },
+      {
+        "id": 500,
+        "amount": -6
+      },
+      {
+        "id": 502,
+        "amount": -6
+      },
+      {
+        "id": 483,
+        "amount": -2
+      },
+      {
+        "id": 504,
+        "amount": -2
+      },
+      {
+        "id": 454,
+        "amount": -1
+      },
+      {
+        "id": 492,
+        "amount": -1
+      },
+      {
+        "id": 475,
+        "amount": -1
+      },
+      {
+        "id": 351,
+        "amount": -1
+      },
+      {
+        "id": 352,
+        "amount": -1
+      },
+      {
+        "id": 486,
+        "amount": -3
+      }
+    ],
+    "invoice_number": "283248860_2026-09-25[26]",
+    "type": 3
+  },
+  "total_items": 20,
+  "total_units": 49,
+  "batch": true
+}
